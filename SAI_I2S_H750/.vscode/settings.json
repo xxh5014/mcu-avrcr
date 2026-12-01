@@ -1,0 +1,7 @@
+{
+    "clangd.path": "/usr/bin/clangd",//找不到clangd服务器，就指定路径
+    "clangd.arguments": [
+        "--compile-commands-dir=build",
+        "--query-driver=/usr/bin/arm-none-eabi-*"
+    ]
+}

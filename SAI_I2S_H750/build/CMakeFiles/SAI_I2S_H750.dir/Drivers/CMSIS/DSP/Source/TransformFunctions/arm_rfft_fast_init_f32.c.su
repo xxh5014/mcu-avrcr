@@ -1,0 +1,2 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c:201:19:arm_rfft_1024_fast_init_f32	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c:292:12:arm_rfft_fast_init_f32	8	static

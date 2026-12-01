@@ -1,0 +1,344 @@
+我先确认工程里这套模块已有的接口和调用入口，再按实际代码给出使用顺序。
+
+Read 
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/lpc_psola_formant.txt"
+}
+
+Read 
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/formant.h"
+}
+
+Read 
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/psola.h"
+}
+
+Read 
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/voice.h"
+}
+
+Search for `lpc|psola|formant|PSOLA|LPC`
+
+Read , lines 60 to 90
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/Core/Src/main.c",
+  "view_range": [
+    60,
+    90
+  ]
+}
+
+Read , lines 150 to 240
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/Core/Src/main.c",
+  "view_range": [
+    150,
+    240
+  ]
+}
+
+Read 
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/CMakeLists.txt"
+}
+
+Read , lines 306 to 480
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/formant.c",
+  "view_range": [
+    306,
+    480
+  ]
+}
+
+确认后，这套接口已经封装好，可直接按“采集块 → 调用 → 播放块”的顺序接入，不需要改模块内部。
+
+Search for `audio_stereo_buffer|i2s[a-zA-Z0-9_]*tx|SAI_TX|mic_mono_buffer`
+
+Read , lines 18 to 52
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/formant.h",
+  "view_range": [
+    18,
+    52
+  ]
+}
+
+Read , lines 1 to 100
+Completed with input: {
+  "path": "/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/Core/Inc/i2s.h",
+  "view_range": [
+    1,
+    100
+  ]
+}
+
+Requested chat rename
+Completed with input: {
+  "title": "接入 LPC PSOLA 音色变声",
+  "automatic": true
+}
+
+按下面顺序使用：
+
+1. 在工程中包含头文件：
+
+```c
+#include "formant.h"
+#include "i2s.h"
+```
+
+2. 声音采集到完整单声道块后调用：
+
+```c
+if (mic_mono_buffer_size[0] == MIC_MONO_BUFFER_SIZE) {
+    VoiceChange_Status status = VoiceChange_Process(
+        mic_mono_buffer[0],
+        voice_output,
+        MIC_MONO_BUFFER_SIZE,
+        SAMPLE_RATE,
+        1.20f,
+        1.08f
+    );
+
+    mic_mono_buffer_size[0] = 0;
+}
+```
+
+参数含义：
+
+- `pitch_ratio = 1.20f`：音高提高约 20%
+- `formant_ratio = 1.08f`：共振峰向高频移动约 8%
+
+常用比例：
+
+- 降低音高：`0.8f`
+- 提高音高：`1.2f`
+- 更尖更亮：`formant_ratio > 1.0f`
+- 更沉更粗：`formant_ratio < 1.0f`
+
+比例范围：
+
+- 音高：`0.5f ~ 2.0f`
+- 共振峰：`0.7f ~ 1.4f`
+
+3. 确保必须转换和输出的块满足：
+
+- 单声道 `int16_t PCM`
+- 采样率为 `8000 ~ 48000 Hz`
+- 每块最多 `2048` 个采样点
+- 建议每块 `800 ~ 1600` 个采样点，约 `50 ~ 100 ms`
+
+工程中可直接使用：
+
+```c
+#define MIC_MONO_BUFFER_SIZE 1600
+```
+
+但不能超过 `VOICE_CHANGE_MAX_SAMPLES = 2048`。
+
+4. 必须在主循环处理，不要放进 I2S 中断。该模块标记为不可重入，不能同时从两个任务调用。
+
+5. 调用成功后，在现有 I2S 输出流程中使用 `voice_output`：
+
+```c
+if (status == VOICE_CHANGE_OK) {
+    // 将 voice_output 的 PCM 写入实际输出缓冲区
+}
+```
+
+例如依次放入立体声输出：
+
+```c
+audio_stereo_buffer[左声道位置] = voice_output[i];
+audio_stereo_buffer[右声道位置] = voice_output[i];
+```
+
+输入和输出可以指向同一缓冲区，也可以分别使用：
+
+```c
+mic_mono_buffer[0]       // 输入
+voice_output             // 输出
+```
+
+6. 接口调用位置应放在麦克风数据采集完成、原始数据处理之后、I2S 播放数据填充之前。
+
+7. 对第一次接入可先使用：
+
+```c
+pitch_ratio = 1.20f
+formant_ratio = 1.08f
+```
+
+若结果不自然，再逐步调整比例，例如：
+
+- `1.10f / 1.00f`
+- `1.10f / 1.05f`
+- `0.85f / 0.95f`
+
+接口已经完整封装 LPC 分析、PSOLA、共振峰偏移和 LPC 合成，不需要手动调用其他 LPC 或 PSOLA 函数。
+
+
+-------------------------------------------------------------------------------------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+The user is asking a conceptual/educational question about LPC parameters: what does 20ms frame, 10ms hop mean, and what does 12-order mean. This is a pure explanation question, no code changes needed. No skill relevant.
+
+Let me answer clearly and educationally, referencing the actual code constants.
+
+Key constants from formant.c:
+- LPC_FRAME_SIZE = 320 (at 16kHz → 320/16000 = 20ms)
+- LPC_FRAME_HOP = 160 (→ 10ms)
+- LPC_ORDER = 12
+
+Let me explain clearly with the speech context.
+
+I should reference the code locations. Let me explain:
+1. Frame (帧) = 分帧, why speech is quasi-stationary
+2. Frame length 320 samples @ 16kHz = 20ms, why 20ms (voice stationary 20-30ms)
+3. Hop (帧移) = 160 = 10ms, why overlap (50% overlap), to avoid abrupt transitions, time resolution
+4. LPC order 12 = number of poles/coefficients, all-pole model A(z) = 1 + a1 z^-1 + ... a12 z^-12, models vocal tract formants, why 12 (formants per kHz roughly, ~2 poles per formant, so 12 poles ≈ 6 formants, enough for 8kHz bandwidth/16kHz sampling)
+
+Let me give concrete relationships to the code.
+
+No tools needed, I already have all the info. Let me just answer directly and educationally.
+
+I'll reference code lines:
+- [formant.c] constants at lines 8-10
+- windowing loop around line 349-358 (analysis_frame windowing)
+- analyze_lpc_frame autocorrelation
+- lpc_from_autocorrelation
+
+Let me keep it educational but focused.
+这两个都是 LPC 分析阶段的参数，直接影响「分帧」和「声道建模」的方式。我用你项目里的具体数值来讲。
+
+---
+
+## 一、帧（Frame）和帧移（Hop）
+
+### 1. 为什么要把声音切成「帧」
+
+语音信号是非平稳的——人在说话时，声道（喉咙、口腔）形状一直在变，共振峰频率也随之变化。如果拿一整段几秒的语音去做同一个 LPC 模型，只会得到一个「平均声道」，完全没有意义。
+
+但语音有一个特性叫**短时平稳（quasi-stationary）**：在很短的几十毫秒内，声道形状可以近似认为不变。所以标准做法就是**把语音切成一小段一小段，每小段单独建模**，这一小段就叫「帧」。
+
+### 2. 帧长 320 点 = 20ms
+
+你代码里的定义在 [formant.c 第 8-10 行](/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/formant.c#L8-L10)：
+
+```c
+#define LPC_FRAME_SIZE   320U
+#define LPC_FRAME_HOP    160U
+```
+
+采样率 16 kHz，所以：
+
+- 帧长 = 320 / 16000 = **0.02s = 20ms**
+- 帧移 = 160 / 16000 = **0.01s = 10ms**
+
+为什么选 20ms？这是一个经验平衡点：
+
+| 帧太长 | 帧太短 |
+|---|---|
+| 帧内声道已经变了，LPC 模型「糊」掉细节 | 样本太少，自相关估计不准，模型不稳定 |
+| 频率分辨率高，但时间分辨率低 | 时间分辨率高，但频率分辨率低 |
+
+语音的声道在一个音素内（约 20~50ms）基本不变，所以 **20~30ms 是 LPC 的甜点区间**。你取 20ms 是标准选择。
+
+### 3. 帧移 160 点 = 10ms（50% 重叠）
+
+帧移是「下一帧的起点比上一帧往前挪多少」。你这里是 160 点，正好是帧长的一半，即**相邻两帧重叠 50%**。
+
+为什么不让帧紧挨着（帧移=帧长）？因为帧的边缘会「截断」信号，产生不连续。你在代码里也看到了加窗处理（[formant.c 的窗函数部分](/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/formant.c#L349-L358)），用的是汉明窗，窗在两端是趋近 0 的：
+
+```c
+0.54f - 0.46f * cosf(2π * n / (LPC_FRAME_SIZE - 1))
+```
+
+如果不重叠，窗两端被压到接近 0 的样本就「浪费」了，帧边界会丢信息、出现咔哒声。**50% 重叠**让相邻帧平滑过渡，信息不丢，同时时间分辨率仍保持 10ms 量级。
+
+一句话总结帧长/帧移的作用：
+
+> **帧长决定「一次看多长来建模」，帧移决定「隔多久重新建模一次」。20ms/10ms 是时间分辨率和频率分辨率之间的标准折中。**
+
+---
+
+## 二、12 阶（LPC Order）是什么意思
+
+### 1. 数学含义
+
+LPC 把声道看成一个**全极点滤波器**（all-pole filter），它的传输函数是：
+
+```
+A(z) = 1 + a1·z⁻¹ + a2·z⁻² + ... + a12·z⁻¹²
+```
+
+「12 阶」就是**有 12 个系数 a1~a12**，也就是这个模型有 12 个极点。你的代码里：
+
+```c
+#define LPC_ORDER   12U
+```
+
+对应数组 `analysis_lpc[frame][13]`（多出来的下标 0 固定为 1，是系数 a0）。
+
+在 [lpc_from_autocorrelation](/mnt/d/xhx/AVRCR/MCU/SAI_I2S_H750/User/formant.c#L32) 里，Levinson-Durbin 递推就是一层层地把阶数从 1 递推到 12，逐步逼近真实频谱。
+
+### 2. 物理含义：阶数 = 能描述的共振峰个数
+
+这是最关键的理解：
+
+- **1 对极点（2 阶）能描画 1 个共振峰**（声道里的一次谐振峰）。
+- 所以 **12 阶 ≈ 最多描述 6 个共振峰**（F1~F6 量级）。
+
+人声的共振峰主要集中在低频，采样率 16 kHz 时，Nyquist 频率是 8 kHz。经验公式是：
+
+> 阶数 ≈ 采样率(kHz) 左右，或更高一点（语音常用 10~14）
+
+具体地说：
+
+| 阶数太低（如 4~6） | 阶数太高（如 24+） |
+|---|---|
+| 只能描述 2~3 个峰，谱包络太粗糙，合成声音「闷、糊」 | 开始去拟合频谱里的细小毛刺/噪声，容易过拟合、模型不稳定 |
+
+12 阶在 16 kHz 采样下是经典选择：既能覆盖主要的几个共振峰，又不会把噪声尖峰也当成声道特征。如果是 44.1kHz 采样，通常就要用到 16~20 阶甚至更高（因为带宽更大、可描述的峰更多）。
+
+### 3. 阶数在整条链路里的作用
+
+回顾你问过的那条链路，12 阶贯穿始终：
+
+1. **分析**：用 12 个系数拟合输入帧的自相关，得到声道模型 `analysis_lpc`
+2. **逆滤波**：用这 12 个系数从原声中减掉「声道贡献」，留下激励 `residual`
+3. **合成**：用变换后的 12 个系数 `lpc` 把激励「塞回」一个（共振峰被移动过的）声道，重建声音
+
+所以阶数 = 整个「声道形状」被压缩成的参数量，**阶数越大，描述的声道越精细，但计算量和稳定性风险也越大**。
+
+---
+
+## 三、一句话总结
+
+| 参数 | 值 | 作用 |
+|---|---|---|
+| 帧长 | 320 点 = 20ms | 一次看多长来建模，20ms 内声道近似不变 |
+| 帧移 | 160 点 = 10ms | 隔多久重建模一次，50% 重叠避免帧边界失真 |
+| 阶数 | 12 | 声道模型有 12 个极点 ≈ 最多 6 个共振峰，够用且稳定 |
+
+这三个值配合起来，就是「每 10ms 用 12 阶模型重新描述一次这段 20ms 语音的声道形状」，这是 LPC 变声里最核心的参数组。
+
+需要的话，我可以进一步讲 **12 阶系数和共振峰 F1/F2 具体是怎么对应的**，或者讲你代码里 `shift_formant_envelope` 是如何通过改这 12 个系数来移动共振峰的。

@@ -1,0 +1,8 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles/SAI_I2S_H750.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles/edit_cache.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles/rebuild_cache.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/User/CMakeFiles/edit_cache.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/User/CMakeFiles/rebuild_cache.dir

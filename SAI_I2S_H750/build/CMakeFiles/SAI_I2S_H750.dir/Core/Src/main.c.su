@@ -1,0 +1,6 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/main.c:453:6:MPU_Config	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/main.c:107:5:handle_sai	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/main.c:484:6:Error_Handler	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/main.c:368:6:SystemClock_Config	120	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/main.c:426:6:PeriphCommonClock_Config	200	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/main.c:135:5:main	6424	static
