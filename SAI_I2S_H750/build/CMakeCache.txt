@@ -15,6 +15,9 @@
 ########################
 
 //Path to a program.
+CARGO_EXECUTABLE:FILEPATH=/home/hx/.cargo/bin/cargo
+
+//Path to a program.
 CMAKE_ADDR2LINE:FILEPATH=/usr/bin/arm-none-eabi-addr2line
 
 //Path to a program.

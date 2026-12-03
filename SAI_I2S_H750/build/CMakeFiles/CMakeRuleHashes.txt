@@ -1,0 +1,3 @@
+# Hashes of file build rules.
+d05796aa5aae347c24924d8099c66a63 CMakeFiles/rust_uart_demo_build
+734808331d4977c802a1dcff5bf01839 rust-target/thumbv7em-none-eabihf/release/librust_uart_demo.a

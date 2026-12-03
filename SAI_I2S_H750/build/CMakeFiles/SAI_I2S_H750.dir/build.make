@@ -376,10 +376,24 @@ CMakeFiles/SAI_I2S_H750.dir/User/psola.c.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/SAI_I2S_H750.dir/User/psola.c.s"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/e/Project2020/MCU/SAI_I2S_H750/User/psola.c -o CMakeFiles/SAI_I2S_H750.dir/User/psola.c.s
 
+CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
+CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj: ../User/rust_bridge.c
+CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/User/rust_bridge.c
+
+CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Preprocessing C source to CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.i"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -E /mnt/e/Project2020/MCU/SAI_I2S_H750/User/rust_bridge.c > CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.i
+
+CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green "Compiling C source to assembly CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.s"
+	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -S /mnt/e/Project2020/MCU/SAI_I2S_H750/User/rust_bridge.c -o CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.s
+
 CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj: ../User/spectrum.c
 CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building C object CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c
 
 CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.i: cmake_force
@@ -393,7 +407,7 @@ CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.s: cmake_force
 CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj: ../User/voice.c
 CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building C object CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/User/voice.c
 
 CMakeFiles/SAI_I2S_H750.dir/User/voice.c.i: cmake_force
@@ -407,7 +421,7 @@ CMakeFiles/SAI_I2S_H750.dir/User/voice.c.s: cmake_force
 CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj: ../User/world.c
 CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building C object CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/User/world.c
 
 CMakeFiles/SAI_I2S_H750.dir/User/world.c.i: cmake_force
@@ -421,7 +435,7 @@ CMakeFiles/SAI_I2S_H750.dir/User/world.c.s: cmake_force
 CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.obj: ../User/wsola.c
 CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building C object CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/User/wsola.c
 
 CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.i: cmake_force
@@ -435,7 +449,7 @@ CMakeFiles/SAI_I2S_H750.dir/User/wsola.c.s: cmake_force
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c.obj: ../Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tables.c.i: cmake_force
@@ -449,7 +463,7 @@ CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_common_tab
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c.obj: ../Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_structs.c.i: cmake_force
@@ -463,7 +477,7 @@ CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/CommonTables/arm_const_stru
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c.obj: ../Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f32.c.i: cmake_force
@@ -477,7 +491,7 @@ CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/FastMathFunctions/arm_cos_f
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c.obj: ../Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal.c.i: cmake_force
@@ -491,7 +505,7 @@ CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitr
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c.obj: ../Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitreversal2.c.i: cmake_force
@@ -505,7 +519,7 @@ CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_bitr
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c.obj: ../Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_f32.c.i: cmake_force
@@ -519,7 +533,7 @@ CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c.obj: ../Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_init_f32.c.i: cmake_force
@@ -533,7 +547,7 @@ CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c.obj: ../Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft_radix8_f32.c.i: cmake_force
@@ -547,7 +561,7 @@ CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_cfft
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c.obj: ../Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_f32.c.i: cmake_force
@@ -561,7 +575,7 @@ CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/flags.make
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c.obj: ../Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c.obj: CMakeFiles/SAI_I2S_H750.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building C object CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c.obj"
 	/usr/bin/arm-none-eabi-gcc $(C_DEFINES) $(C_INCLUDES) $(C_FLAGS) -MD -MT CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c.obj -MF CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c.obj.d -o CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c.obj -c /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c
 
 CMakeFiles/SAI_I2S_H750.dir/Drivers/CMSIS/DSP/Source/TransformFunctions/arm_rfft_fast_init_f32.c.i: cmake_force
@@ -596,6 +610,7 @@ SAI_I2S_H750_OBJECTS = \
 "CMakeFiles/SAI_I2S_H750.dir/User/notch.c.obj" \
 "CMakeFiles/SAI_I2S_H750.dir/User/protocol.c.obj" \
 "CMakeFiles/SAI_I2S_H750.dir/User/psola.c.obj" \
+"CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj" \
 "CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj" \
 "CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj" \
 "CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj" \
@@ -661,6 +676,7 @@ SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/User/mixing.c.obj
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/User/notch.c.obj
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/User/protocol.c.obj
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/User/psola.c.obj
+SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/User/world.c.obj
@@ -701,8 +717,9 @@ SAI_I2S_H750.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/S
 SAI_I2S_H750.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart.c.obj
 SAI_I2S_H750.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c.obj
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/build.make
+SAI_I2S_H750.elf: rust-target/thumbv7em-none-eabihf/release/librust_uart_demo.a
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Linking C executable SAI_I2S_H750.elf"
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Linking C executable SAI_I2S_H750.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/SAI_I2S_H750.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.

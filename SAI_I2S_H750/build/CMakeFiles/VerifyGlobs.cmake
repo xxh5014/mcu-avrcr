@@ -16,6 +16,7 @@ set(OLD_GLOB
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/notch.c"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/protocol.c"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/psola.c"
+  "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/rust_bridge.c"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/voice.c"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/world.c"

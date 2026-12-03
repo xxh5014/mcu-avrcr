@@ -1,3 +1,24 @@
+/*
+采集三相电流 → 坐标变换 → PI 电流控制 → 反坐标变换 → SVPWM → 控制三相逆变器 → 电机旋转
+FOC 控制流程：
+1. 采集三相电流（A、B、C）
+2. 进行 Clarke 坐标变换，得到 α、β 坐标系
+3. 进行 Park 坐标变换，得到 d、q 坐标系
+4. 对 d、q 坐标系的电流进行 PI 控制，得到 d、q 坐标系的电压
+5. 进行 Park 逆变换，得到 α、β 坐标系的电压
+6. 进行 Clarke 逆变换，得到三相电压（A、B、C）
+7. 进行 SVPWM 计算，得到三相占空比（A、B、C）
+8. 输出
+FOC输入电角度（当前角度转化而来），还有Iq_ref（目标电流），还有最大占空比限制	
+
+典型 FOC 电流环：
+采样三相电流 → Clarke/Park → 得到 Id、Iq 反馈；
+误差：e_d = Id_ref - Id，e_q = Iq_ref - Iq；
+PI 控制器算出 Ud、Uq；
+Ud、Uq 经反 Park 变换成 αβ 电压；
+SVPWM 根据 Vdc 和最大占空比限制，生成三相 PWM
+*/
+
 #include "foc.h"
 #include "math.h"
 #include "usart.h"

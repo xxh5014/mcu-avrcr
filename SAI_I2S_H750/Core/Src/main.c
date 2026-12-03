@@ -1,5 +1,5 @@
 /* USER CODE BEGIN Header */
-/**
+/** nslookup google.com
   ******************************************************************************
   * @file           : main.c
   * @brief          : Main program body
@@ -36,6 +36,7 @@
 #include "digital_filter.h"
 #include "mixing.h"
 #include "formant.h"
+#include "rust_demo.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -176,6 +177,9 @@ int main(void)
   MX_SAI1_Init();
   /* USER CODE BEGIN 2 */
   init_usart();
+  if (rust_demo_run() != 0) {
+    Error_Handler();
+  }
   init_i2s();
   init_sai();
 //

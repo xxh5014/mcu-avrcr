@@ -131,6 +131,19 @@ SAI_I2S_H750/fast:
 .PHONY : SAI_I2S_H750/fast
 
 #=============================================================================
+# Target rules for targets named rust_uart_demo_build
+
+# Build rule for target.
+rust_uart_demo_build: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 rust_uart_demo_build
+.PHONY : rust_uart_demo_build
+
+# fast build rule for target.
+rust_uart_demo_build/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/rust_uart_demo_build.dir/build.make CMakeFiles/rust_uart_demo_build.dir/build
+.PHONY : rust_uart_demo_build/fast
+
+#=============================================================================
 # Target rules for targets named STM32_Drivers
 
 # Build rule for target.
@@ -887,6 +900,30 @@ User/psola.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/User/psola.c.s
 .PHONY : User/psola.c.s
 
+User/rust_bridge.obj: User/rust_bridge.c.obj
+.PHONY : User/rust_bridge.obj
+
+# target to build an object file
+User/rust_bridge.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj
+.PHONY : User/rust_bridge.c.obj
+
+User/rust_bridge.i: User/rust_bridge.c.i
+.PHONY : User/rust_bridge.i
+
+# target to preprocess a source file
+User/rust_bridge.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.i
+.PHONY : User/rust_bridge.c.i
+
+User/rust_bridge.s: User/rust_bridge.c.s
+.PHONY : User/rust_bridge.s
+
+# target to generate assembly for a file
+User/rust_bridge.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.s
+.PHONY : User/rust_bridge.c.s
+
 User/spectrum.obj: User/spectrum.c.obj
 .PHONY : User/spectrum.obj
 
@@ -999,6 +1036,7 @@ help:
 	@echo "... depend"
 	@echo "... edit_cache"
 	@echo "... rebuild_cache"
+	@echo "... rust_uart_demo_build"
 	@echo "... SAI_I2S_H750"
 	@echo "... STM32_Drivers"
 	@echo "... Core/Src/dma.obj"
@@ -1094,6 +1132,9 @@ help:
 	@echo "... User/psola.obj"
 	@echo "... User/psola.i"
 	@echo "... User/psola.s"
+	@echo "... User/rust_bridge.obj"
+	@echo "... User/rust_bridge.i"
+	@echo "... User/rust_bridge.s"
 	@echo "... User/spectrum.obj"
 	@echo "... User/spectrum.i"
 	@echo "... User/spectrum.s"

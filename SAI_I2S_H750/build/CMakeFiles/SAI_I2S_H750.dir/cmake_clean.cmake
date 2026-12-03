@@ -62,6 +62,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/SAI_I2S_H750.dir/User/protocol.c.obj.d"
   "CMakeFiles/SAI_I2S_H750.dir/User/psola.c.obj"
   "CMakeFiles/SAI_I2S_H750.dir/User/psola.c.obj.d"
+  "CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj"
+  "CMakeFiles/SAI_I2S_H750.dir/User/rust_bridge.c.obj.d"
   "CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj"
   "CMakeFiles/SAI_I2S_H750.dir/User/spectrum.c.obj.d"
   "CMakeFiles/SAI_I2S_H750.dir/User/voice.c.obj"

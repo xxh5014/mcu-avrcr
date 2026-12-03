@@ -103,4 +103,5 @@ CMakeFiles/SAI_I2S_H750.dir/Core/Src/main.c.obj: \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/User/digital_filter.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/User/mixing.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/User/voice.h \
- /mnt/e/Project2020/MCU/SAI_I2S_H750/User/formant.h
+ /mnt/e/Project2020/MCU/SAI_I2S_H750/User/formant.h \
+ /mnt/e/Project2020/MCU/SAI_I2S_H750/User/rust_demo.h
