@@ -1,14 +1,14 @@
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:31:6:MX_USART2_UART_Init	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:74:6:HAL_UART_MspInit	232	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:118:6:HAL_UART_MspDeInit	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:173:6:init_usart	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:173:6:init_usart	16	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:203:6:set_protocol_numb	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:207:6:serial_tx	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:211:9:usart_write	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:211:9:usart_write	4	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:224:9:myprint	1044	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:236:9:serial_send	16	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:256:5:get_usart_status	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:262:5:usart_send	16	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:296:6:HAL_UART_TxCpltCallback	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:306:19:usart_rx_handle_ms	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:306:19:usart_rx_handle_ms	24	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/usart.c:343:6:HAL_UART_RxCpltCallback	8	static

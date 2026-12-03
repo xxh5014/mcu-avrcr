@@ -13,5 +13,5 @@ C_DEFINES = -DARM_DSP_CONFIG_TABLES -DARM_FAST_ALLOW_TABLES -DARM_FFT_ALLOW_TABL
 
 C_INCLUDES = -I/mnt/e/Project2020/MCU/SAI_I2S_H750/User -I/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/CMSIS/DSP/Include -I/mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Core/Inc -I/mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/STM32H7xx_HAL_Driver/Inc -I/mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy -I/mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32H7xx/Include -I/mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/CMSIS/Include
 
-C_FLAGS =  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -Og -g2 -std=gnu11
+C_FLAGS =  -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -mcpu=cortex-m7 -mfpu=fpv5-d16 -mfloat-abi=hard  -Wall -fdata-sections -ffunction-sections -fstack-usage -O1 -g2 -std=gnu11
 

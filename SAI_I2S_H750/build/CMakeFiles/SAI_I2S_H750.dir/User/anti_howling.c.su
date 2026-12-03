@@ -1,14 +1,5 @@
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:78:14:process_notch	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:178:12:find_matching_notch	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:191:12:find_candidate	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:209:12:allocate_candidate	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:221:12:allocate_notch	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:109:14:peak_prominence	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:89:14:interpolate_peak	32	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:133:17:find_peaks	560	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:62:13:set_notch_coefficients	32	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:231:13:activate_notch	32	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:249:13:analyze_frame	64	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:330:5:anti_howling_init	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:363:9:anti_howling_process_sample	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:133:17:find_peaks	584	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:330:5:anti_howling_init	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:363:9:anti_howling_process_sample	144	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c:417:6:test_anti_howling	0	static

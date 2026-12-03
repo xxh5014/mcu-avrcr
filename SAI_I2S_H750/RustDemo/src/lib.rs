@@ -8,7 +8,7 @@ fn panic(_info: &PanicInfo) -> ! {
 }
 
 unsafe extern "C" {
-    fn rust_uart_write(data: *const u8, length: u16) -> i32;
+    fn rust_uart_write2(data: *const u8, length: u16) -> i32;
 }
 
 #[no_mangle]
@@ -21,7 +21,7 @@ pub extern "C" fn rust_demo_run() -> i32 {
         b"Rust demo FAIL: arithmetic check\r\n"
     };
 
-    let status = unsafe { rust_uart_write(message.as_ptr(), message.len() as u16) };
+    let status = unsafe { rust_uart_write2(message.as_ptr(), message.len() as u16) };
     if status != 0 {
         return status;
     }

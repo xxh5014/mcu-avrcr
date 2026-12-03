@@ -1,6 +1,5 @@
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:69:13:prepare_fft_input	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:223:14:calculate_peak_frequency	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:91:17:calculate_peak_frequencies	544	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:52:6:init_fft	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:163:6:multipeak_spectrum_test	64	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:247:6:spectrum_test	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:91:17:calculate_peak_frequencies	568	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:52:6:init_fft	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:163:6:multipeak_spectrum_test	80	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/spectrum.c:247:6:spectrum_test	16	static

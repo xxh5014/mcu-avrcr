@@ -1,5 +1,5 @@
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c:165:6:HAL_GPIO_Init	32	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c:303:6:HAL_GPIO_DeInit	20	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c:165:6:HAL_GPIO_Init	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c:303:6:HAL_GPIO_DeInit	48	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c:390:15:HAL_GPIO_ReadPin	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c:424:6:HAL_GPIO_WritePin	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_gpio.c:446:6:HAL_GPIO_TogglePin	0	static

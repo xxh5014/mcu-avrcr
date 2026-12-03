@@ -47,15 +47,10 @@
 /* USER CODE BEGIN PD */
 #define AUDIO_MODE_MIXING          0U
 #define AUDIO_MODE_VOICE_CHANGE    1U
-#define AUDIO_MODE                 AUDIO_MODE_VOICE_CHANGE
 
 #define VOICE_PITCH_RATIO          1.3f  //0.5–2.0
 #define VOICE_FORMANT_RATIO        1.1f  //0.7–1.4
 
-#if (AUDIO_MODE != AUDIO_MODE_MIXING) && \
-    (AUDIO_MODE != AUDIO_MODE_VOICE_CHANGE)
-#error "Unsupported AUDIO_MODE"
-#endif
 
 /* USER CODE END PD */
 
@@ -105,13 +100,15 @@ if (mic_mono_buffer_size[0] == MIC_MONO_BUFFER_SIZE) {
 }
 */
 
+int16_t stereo_buf[STEREO_FRAME_SIZE];
 int handle_sai(volatile SAI_QUEUE_STRUCT *sai_queue, volatile int16_t *i16_buf) {//指针传递，最好用volatile修饰，否则会导致编译器优化，导致指针失效
   volatile uint8_t sai_read_index = sai_queue->read_index;
   if(sai_read_index != sai_queue->write_index) {
     volatile int32_t *samples = sai_queue->samples[sai_read_index];
-
     for(int i=0; i<STEREO_HALF_FRAME_SIZE; i++) {
-      i16_buf[i] = (int16_t)(samples[i] >> 8);
+      i16_buf[i] = (int16_t)(samples[i] >> 6);
+      //i16_buf[i]*=1;
+      //embedfire_send_actual_val(0x01, (int32_t)i16_buf[i]);
     }
     
     __DMB();
@@ -120,8 +117,7 @@ int handle_sai(volatile SAI_QUEUE_STRUCT *sai_queue, volatile int16_t *i16_buf) 
     if(sai_read_index>=SAI_QUEUE_CNT)
       sai_read_index = 0;
     sai_queue->read_index = sai_read_index;
-      //embedfire_send_actual_val(0x01, sai_queue->read_index);
-      //embedfire_send_actual_val(0x02, sai_queue->write_index);
+      //embedfire_send_actual_val(0x02, 300);
     //myprint(SERIAL_N_DEBUG, "ri: %d,  wi:%d\r\n", sai_queue->read_index, sai_queue->write_index);
     return STEREO_HALF_FRAME_SIZE;
   }
@@ -141,7 +137,6 @@ int main(void)
   uint32_t timer_2000ms, timer_1000ms, timer_100ms, timer_10ms, prev_tick, tick_temp;
   uint32_t u32a, index;
   
-  volatile int16_t stereo_buf[STEREO_FRAME_SIZE];
   static int16_t voice_input[MONO_HALF_FRAME_SIZE];
   static int16_t voice_output[MONO_HALF_FRAME_SIZE];
   static int16_t voice_stereo_output[STEREO_HALF_FRAME_SIZE];
@@ -204,54 +199,21 @@ int main(void)
   while (1)
   {
 		usart_send(SERIAL_N_DEBUG);
-
-#if AUDIO_MODE == AUDIO_MODE_VOICE_CHANGE
+    pop_i2s_stereo(&i2s1_stereo_queue);
+    
     iret = handle_sai(&sai1A_audio_queue, stereo_buf);
     if(iret>0) {
-      for (uint32_t frame = 0U; frame < MONO_HALF_FRAME_SIZE; ++frame) {
-        voice_input[frame] = stereo_buf[2U * frame];
-      }
-
-      VoiceChange_Status status = VoiceChange_Process(
-        voice_input,
-        voice_output,
-        MONO_HALF_FRAME_SIZE,
-        (uint32_t)SAMPLE_RATE,
-        VOICE_PITCH_RATIO,
-        VOICE_FORMANT_RATIO);
-
-      //for(i=0; i<STEREO_HALF_FRAME_SIZE; i++) {
-      //  voice_output[i] = voice_input[i];
-      //}
-
-      if (status == VOICE_CHANGE_OK) {
-        for (uint32_t frame = 0U; frame < MONO_HALF_FRAME_SIZE; ++frame) {
-          voice_stereo_output[2U * frame] = voice_output[frame];
-          voice_stereo_output[2U * frame + 1U] = voice_output[frame];
-        }
-        push_i2s_stereo(&i2s1_stereo_queue, voice_stereo_output);
-      } else {
-        myprint(SERIAL_N_DEBUG, "VoiceChange failed: %d\r\n", (int)status);
-      }
-    }
-#elif AUDIO_MODE == AUDIO_MODE_MIXING
-    iret = handle_sai(&sai1A_audio_queue, stereo_buf);
-    if(iret>0) {
+            //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
       mixing_push_to_queue(&mixing_mono_queue_1, stereo_buf, 0);
     }
 
 
     iret = handle_sai(&sai1B_audio_queue, stereo_buf);
     if(iret>0) {
-      //mixing_push_to_queue(&mixing_mono_queue_2, stereo_buf, 1);
+      mixing_push_to_queue(&mixing_mono_queue_2, stereo_buf, 1);
     }
 
     handle_mixing();
-#endif
-    //if(iret>0)push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
-    //myprint(SERIAL_N_DEBUG, "iret: %d\r\n", iret);
-    pop_i2s_stereo(&i2s1_stereo_queue);
-    
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */

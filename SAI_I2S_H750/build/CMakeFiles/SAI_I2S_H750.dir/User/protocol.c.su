@@ -1,4 +1,4 @@
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/protocol.c:9:6:protocol_init	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/protocol.c:16:9:parsing_2X3X	4	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/protocol.c:103:9:packing_2X3X_cs	4	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/protocol.c:103:9:packing_2X3X_cs	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/protocol.c:134:6:protocal_embedfire_report	12	static

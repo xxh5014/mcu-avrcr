@@ -1,6 +1,5 @@
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/beamforming.c:47:16:clamp_pcm16	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/beamforming.c:57:6:Beamforming_Reset	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/beamforming.c:91:5:Beamforming_SetDirection	32	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/beamforming.c:66:6:Beamforming_Init	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/User/beamforming.c:125:6:Beamforming_SetOutputGain	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/beamforming.c:138:6:Beamforming_ProcessBlock	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/beamforming.c:138:6:Beamforming_ProcessBlock	32	static

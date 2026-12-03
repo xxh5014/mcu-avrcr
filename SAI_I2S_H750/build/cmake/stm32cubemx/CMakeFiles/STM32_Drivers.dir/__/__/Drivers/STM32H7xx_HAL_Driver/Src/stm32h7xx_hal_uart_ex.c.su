@@ -1,4 +1,3 @@
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:981:13:UARTEx_Wakeup_AddressConfig	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:999:13:UARTEx_SetNbDataToProcess	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:166:19:HAL_RS485Ex_Init	24	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:272:13:HAL_UARTEx_WakeupCallback	0	static
@@ -12,7 +11,7 @@
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:559:19:HAL_UARTEx_DisableFifoMode	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:605:19:HAL_UARTEx_SetTxFifoThreshold	16	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:654:19:HAL_UARTEx_SetRxFifoThreshold	16	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:711:19:HAL_UARTEx_ReceiveToIdle	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:711:19:HAL_UARTEx_ReceiveToIdle	40	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:834:19:HAL_UARTEx_ReceiveToIdle_IT	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:891:19:HAL_UARTEx_ReceiveToIdle_DMA	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c:957:29:HAL_UARTEx_GetRxEventType	0	static

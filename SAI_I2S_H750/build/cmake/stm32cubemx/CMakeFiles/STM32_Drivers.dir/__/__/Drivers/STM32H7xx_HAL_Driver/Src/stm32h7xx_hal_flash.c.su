@@ -6,7 +6,7 @@
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c:933:19:HAL_FLASH_OB_Unlock	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c:955:19:HAL_FLASH_OB_Lock	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c:1051:10:HAL_FLASH_GetError	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c:1076:19:FLASH_WaitForLastOperation	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c:1076:19:FLASH_WaitForLastOperation	24	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c:160:19:HAL_FLASH_Program	16	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c:325:19:HAL_FLASH_Program_IT	16	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_flash.c:1160:19:FLASH_OB_WaitForLastOperation	16	static
