@@ -1,0 +1,6 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/os_support.h:111:20:_speex_fatal	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fftr.c:32:15:kiss_fftr_alloc	72	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fftr.c:81:6:kiss_fftr	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fftr.c:136:6:kiss_fftri	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fftr.c:173:6:kiss_fftr2	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fftr.c:261:6:kiss_fftri2	16	static

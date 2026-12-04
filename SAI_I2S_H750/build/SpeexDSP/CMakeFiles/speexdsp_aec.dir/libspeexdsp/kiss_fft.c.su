@@ -1,0 +1,5 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fft.c:322:6:kf_shuffle	56	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fft.c:355:6:kf_work	248	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fft.c:464:14:kiss_fft_alloc	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fft.c:505:6:kiss_fft_stride	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/kiss_fft.c:519:6:kiss_fft	8	static

@@ -1,0 +1,15 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:173:20:compute_opt_delay	72	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:354:13:shift_timings	4	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:712:12:_jitter_buffer_update_delay	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:333:13:update_timings	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:295:13:jitter_buffer_reset	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:270:22:jitter_buffer_init	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:326:13:jitter_buffer_destroy	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:366:13:jitter_buffer_put	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:463:12:jitter_buffer_get	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:676:12:jitter_buffer_get_another	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:735:12:jitter_buffer_update_delay	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:745:12:jitter_buffer_get_pointer_timestamp	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:750:13:jitter_buffer_tick	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:766:13:jitter_buffer_remaining_span	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/jitter.c:779:12:jitter_buffer_ctl	16	static

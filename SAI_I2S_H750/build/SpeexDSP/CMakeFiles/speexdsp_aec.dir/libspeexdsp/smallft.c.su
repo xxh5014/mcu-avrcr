@@ -1,0 +1,11 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:116:13:dradf2	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:171:13:dradf4	88	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:636:13:dradb2	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:688:13:dradb3	64	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:751:13:dradb4	80	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:273:13:dradfg	112	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:842:13:dradbg	112	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:1234:6:spx_drft_forward	80	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:1239:6:spx_drft_backward	88	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:1244:6:spx_drft_init	104	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/smallft.c:1252:6:spx_drft_clear	8	static

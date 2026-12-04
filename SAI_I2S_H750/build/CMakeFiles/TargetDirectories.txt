@@ -2,6 +2,9 @@
 /mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles/rust_uart_demo_build.dir
 /mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles/edit_cache.dir
 /mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles/rebuild_cache.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/SpeexDSP/CMakeFiles/speexdsp_aec.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/SpeexDSP/CMakeFiles/edit_cache.dir
+/mnt/e/Project2020/MCU/SAI_I2S_H750/build/SpeexDSP/CMakeFiles/rebuild_cache.dir
 /mnt/e/Project2020/MCU/SAI_I2S_H750/build/cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
 /mnt/e/Project2020/MCU/SAI_I2S_H750/build/cmake/stm32cubemx/CMakeFiles/edit_cache.dir
 /mnt/e/Project2020/MCU/SAI_I2S_H750/build/cmake/stm32cubemx/CMakeFiles/rebuild_cache.dir

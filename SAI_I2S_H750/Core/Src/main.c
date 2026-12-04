@@ -1,4 +1,15 @@
 /* USER CODE BEGIN Header */
+/*
+STM32H750xx_FLASH.ld
+
+_Min_Heap_Size：从 0x200（512 字节）改为 0x60000（384 KB）。
+原来的 ._user_heap_stack 放在 DTCMRAM；我改为 ._user_heap 放在 AXI SRAM（RAM）。
+增加 _heap_start 和 _heap_end 边界符号；不再在这个区段里额外预留栈，因为主栈仍由 _estack 放在 DTCMRAM 顶部。
+sysmem.c
+
+_sbrk() 原先从 _end 开始分配，并以 _estack - _Min_Stack_Size 作为堆上限。
+改为从 _heap_start 开始，到 _heap_end 为止，让 malloc/calloc 使用链接脚本指定的 AXI SRAM 堆。
+*/
 /** nslookup google.com
   ******************************************************************************
   * @file           : main.c
@@ -37,6 +48,7 @@
 #include "mixing.h"
 #include "formant.h"
 #include "rust_demo.h"
+#include "aec.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -101,12 +113,14 @@ if (mic_mono_buffer_size[0] == MIC_MONO_BUFFER_SIZE) {
 */
 
 int16_t stereo_buf[STEREO_FRAME_SIZE];
+int16_t stereo2_buf[STEREO_FRAME_SIZE];
+int16_t stereo3_buf[1600];
 int handle_sai(volatile SAI_QUEUE_STRUCT *sai_queue, volatile int16_t *i16_buf) {//指针传递，最好用volatile修饰，否则会导致编译器优化，导致指针失效
   volatile uint8_t sai_read_index = sai_queue->read_index;
   if(sai_read_index != sai_queue->write_index) {
     volatile int32_t *samples = sai_queue->samples[sai_read_index];
     for(int i=0; i<STEREO_HALF_FRAME_SIZE; i++) {
-      i16_buf[i] = (int16_t)(samples[i] >> 6);
+      i16_buf[i] = (int16_t)(samples[i] >> 8);
       //i16_buf[i]*=1;
       //embedfire_send_actual_val(0x01, (int32_t)i16_buf[i]);
     }
@@ -137,9 +151,6 @@ int main(void)
   uint32_t timer_2000ms, timer_1000ms, timer_100ms, timer_10ms, prev_tick, tick_temp;
   uint32_t u32a, index;
   
-  static int16_t voice_input[MONO_HALF_FRAME_SIZE];
-  static int16_t voice_output[MONO_HALF_FRAME_SIZE];
-  static int16_t voice_stereo_output[STEREO_HALF_FRAME_SIZE];
   /* USER CODE END 1 */
 
   /* MPU Configuration--------------------------------------------------------*/
@@ -177,8 +188,15 @@ int main(void)
   }
   init_i2s();
   init_sai();
+
+  for(i=0; i<STEREO_FRAME_SIZE; i++) {
+    stereo_buf[i] = 0;
+    stereo2_buf[i] = 0;
+  }
 //
   Generate_Sine(stereo_buf, TONE_FREQ, AMPLITUDE);
+  //Generate_Sine(stereo2_buf, TONE_FREQ, AMPLITUDE);
+ // Generate_Sine(stereo3_buf, 2000, AMPLITUDE);
   push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
 
 
@@ -191,7 +209,10 @@ int main(void)
   lowpass4_init(SAMPLE_RATE, 600.0f);
 
   init_fft();
-
+  iret = AEC_Init();
+  if (iret != 0) {
+    myprint(SERIAL_N_DEBUG, "AEC init failed: %d\r\n", iret);
+  }
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -201,19 +222,24 @@ int main(void)
 		usart_send(SERIAL_N_DEBUG);
     pop_i2s_stereo(&i2s1_stereo_queue);
     
-    iret = handle_sai(&sai1A_audio_queue, stereo_buf);
+    //iret = handle_sai(&sai1A_audio_queue, stereo_buf);
     if(iret>0) {
             //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
-      mixing_push_to_queue(&mixing_mono_queue_1, stereo_buf, 0);
+            //AEC_Process(const int16_t *mic, const int16_t *speaker, stereo2_buf);
+      //mixing_push_to_queue(&mixing_mono_queue_1, stereo_buf, 0);
+      //Generate_Sine(stereo_buf, TONE_FREQ, AMPLITUDE);
+      //mixing_push_to_queue(&mixing_mono_queue_2, stereo2_buf, 1);
+  //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
     }
 
 
-    iret = handle_sai(&sai1B_audio_queue, stereo_buf);
+    //iret = handle_sai(&sai1B_audio_queue, stereo_buf);
     if(iret>0) {
-      mixing_push_to_queue(&mixing_mono_queue_2, stereo_buf, 1);
+        //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
+      //mixing_push_to_queue(&mixing_mono_queue_2, stereo_buf, 1);
     }
 
-    handle_mixing();
+    //handle_mixing();
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
@@ -228,10 +254,16 @@ int main(void)
 
       timer_100ms += tick_temp;
       if(timer_100ms >= 100) {
+            myprint(SERIAL_N_DEBUG, "timer_100ms\r\n");
+        AEC_Process(stereo_buf, stereo2_buf, stereo3_buf);
+        //push_i2s_stereo(&i2s1_stereo_queue, stereo3_buf);
         timer_100ms = 0;
       }
       timer_1000ms += tick_temp;
       if(timer_1000ms >= 1000) {
+              
+        //Generate_Sine(stereo_buf, TONE_FREQ, AMPLITUDE);
+        //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
         timer_1000ms = 0;
       }
 /*

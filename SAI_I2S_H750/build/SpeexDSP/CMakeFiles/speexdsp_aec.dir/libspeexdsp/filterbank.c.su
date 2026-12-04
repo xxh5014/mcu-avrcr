@@ -1,0 +1,7 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/filterbank.c:54:13:filterbank_new	136	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/filterbank.c:122:6:filterbank_destroy	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/filterbank.c:134:6:filterbank_compute_bank32	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/filterbank.c:156:6:filterbank_compute_psd16	4	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/filterbank.c:173:6:filterbank_compute_bank	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/filterbank.c:190:6:filterbank_compute_psd	4	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/filterbank.c:202:6:filterbank_psy_smooth	416	static

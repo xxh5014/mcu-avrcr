@@ -35,6 +35,9 @@ enable_language(C ASM)
 # Create an executable object type
 add_executable(${CMAKE_PROJECT_NAME})
 
+# Build the SpeexDSP acoustic echo canceller.
+add_subdirectory(SpeexDSP)#xhx
+
 # Add STM32CubeMX generated sources
 add_subdirectory(cmake/stm32cubemx)
 
@@ -123,6 +126,7 @@ list(REMOVE_ITEM CMAKE_C_IMPLICIT_LINK_LIBRARIES ob)
 # Add linked libraries
 target_link_libraries(${CMAKE_PROJECT_NAME}
     stm32cubemx
+    speexdsp_aec #xhx
 
     # Add user defined libraries
 )

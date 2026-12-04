@@ -2,7 +2,7 @@
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:61:6:HAL_I2S_MspInit	248	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:114:6:HAL_I2S_MspDeInit	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:150:6:init_i2s	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:164:6:HAL_I2S_TxHalfCpltCallback	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:172:6:HAL_I2S_TxCpltCallback	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:180:6:push_i2s_stereo	0	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:192:6:pop_i2s_stereo	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:166:6:HAL_I2S_TxHalfCpltCallback	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:174:6:HAL_I2S_TxCpltCallback	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:182:6:push_i2s_stereo	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/i2s.c:194:6:pop_i2s_stereo	16	static

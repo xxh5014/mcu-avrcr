@@ -67,7 +67,7 @@ FLASH (rx)      : ORIGIN = 0x8000000, LENGTH = 128K
 _estack = ORIGIN(DTCMRAM) + LENGTH(DTCMRAM);    /* end of RAM */
 _sstack = _estack - _Min_Stack_Size;
 /* Generate a link error if heap and stack don't fit into RAM */
-_Min_Heap_Size = 0x200;      /* required amount of heap  */
+_Min_Heap_Size = 0x60000;    /* 384 KB heap for SpeexDSP  */
 _Min_Stack_Size = 0x400; /* required amount of stack */
 
 /* Define output sections */
@@ -239,16 +239,17 @@ SECTIONS
   PROVIDE( __bss_start = __tbss_start );
   PROVIDE( __bss_size = __bss_end - __bss_start );
 
-  /* User_heap_stack section, used to check that there is enough RAM left */
-  ._user_heap_stack (NOLOAD) :
+  /* User heap: dynamic allocations such as SpeexDSP live in AXI SRAM. */
+  ._user_heap (NOLOAD) :
   {
     . = ALIGN(8);
     PROVIDE ( end = . );
     PROVIDE ( _end = . );
+    PROVIDE ( _heap_start = . );
     . = . + _Min_Heap_Size;
-    . = . + _Min_Stack_Size;
+    PROVIDE ( _heap_end = . );
     . = ALIGN(8);
-  } >DTCMRAM
+  } >RAM
 
 
 

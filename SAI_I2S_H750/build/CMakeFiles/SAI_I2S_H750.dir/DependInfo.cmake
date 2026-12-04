@@ -35,6 +35,9 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "../cmake/stm32cubemx/../../Drivers/STM32H7xx_HAL_Driver/Inc/Legacy"
   "../cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32H7xx/Include"
   "../cmake/stm32cubemx/../../Drivers/CMSIS/Include"
+  "SpeexDSP/include"
+  "SpeexDSP/include/speex"
+  "../SpeexDSP/include"
   )
 
 # The set of dependency files which are needed:
@@ -79,6 +82,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
 
 # Targets to which this target links.
 set(CMAKE_TARGET_LINKED_INFO_FILES
+  "/mnt/e/Project2020/MCU/SAI_I2S_H750/build/SpeexDSP/CMakeFiles/speexdsp_aec.dir/DependInfo.cmake"
   )
 
 # Fortran module output directory.

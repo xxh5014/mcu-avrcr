@@ -6,7 +6,7 @@ extern "C" {
 #endif
 
 
-#define TONE_FREQ       200.0f
+#define TONE_FREQ       1000.0f
 #define AMPLITUDE       20000.0f
 
 #define SAMPLE_RATE     16000.0f //44100.0f

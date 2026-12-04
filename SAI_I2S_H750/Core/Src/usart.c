@@ -151,17 +151,17 @@ typedef enum {
 
 #define RX_TIMEOUT_MS 10
 
-#define USART_DEBUG_SEND_BUF_SIZE	1024
-#define USART_DEBUG_RECV_BUF_SIZE	512
-#define USART_DEBUG_PROTOCOL_DATA_SIZE	512
+#define USART_DEBUG_SEND_BUF_SIZE	256
+#define USART_DEBUG_RECV_BUF_SIZE	256
+#define USART_DEBUG_PROTOCOL_DATA_SIZE	256
 static uint8_t debug_tx_buf[USART_DEBUG_SEND_BUF_SIZE];
 static uint8_t debug_rx_buf[USART_DEBUG_RECV_BUF_SIZE];
 //static uint8_t debug_temp_buf[USART_DEBUG_SEND_BUF_SIZE];
 static uint8_t debug_protocol_data_buf[USART_DEBUG_PROTOCOL_DATA_SIZE];
 
-#define USART_MAIN_SEND_BUF_SIZE	512
-#define USART_MAIN_RECV_BUF_SIZE	512
-#define USART_MAIN_PROTOCOL_DATA_SIZE	512
+#define USART_MAIN_SEND_BUF_SIZE	256
+#define USART_MAIN_RECV_BUF_SIZE	256
+#define USART_MAIN_PROTOCOL_DATA_SIZE	256
 static uint8_t main_tx_buf[USART_MAIN_SEND_BUF_SIZE];
 static uint8_t main_rx_buf[USART_MAIN_RECV_BUF_SIZE];
 //static uint8_t main_temp_buf[USART_MAIN_SEND_BUF_SIZE];

@@ -151,6 +151,8 @@ void init_i2s() {
   __HAL_I2S_CLEAR_UDRFLAG(&hi2s2);
 
   i2s1_stereo_queue.hi2s = &hi2s2;
+  i2s1_stereo_queue.read_index = 0;
+  i2s1_stereo_queue.write_index = 0;
   
   //HAL_I2S_Transmit_DMA(&hi2s2,
   //                   (uint16_t*)audio_stereo_buffer,

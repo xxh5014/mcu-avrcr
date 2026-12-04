@@ -1,0 +1,10 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:401:24:speex_echo_state_init_mc	64	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:396:24:speex_echo_state_init	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:524:13:speex_echo_state_reset	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:583:13:speex_echo_state_destroy	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:653:13:speex_echo_playback	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:686:13:speex_echo_cancellation	168	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:630:13:speex_echo_capture	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:680:13:speex_echo_cancel	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:1190:6:speex_echo_get_residual	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/mdf.c:1223:12:speex_echo_ctl	64	static

@@ -1,0 +1,41 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/buffer.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/buffer.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/fftwrap.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/fftwrap.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/filterbank.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/filterbank.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/jitter.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/jitter.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/kiss_fft.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/kiss_fft.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/kiss_fftr.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/kiss_fftr.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/mdf.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/mdf.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/preprocess.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/preprocess.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/resample.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/resample.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/scal.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/scal.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/smallft.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/smallft.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testdenoise.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testdenoise.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testecho.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testecho.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testjitter.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testjitter.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testresample.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testresample.c.obj.d"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testresample2.c.obj"
+  "CMakeFiles/speexdsp_aec.dir/libspeexdsp/testresample2.c.obj.d"
+  "libspeexdsp_aec.a"
+  "libspeexdsp_aec.pdb"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang C)
+  include(CMakeFiles/speexdsp_aec.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

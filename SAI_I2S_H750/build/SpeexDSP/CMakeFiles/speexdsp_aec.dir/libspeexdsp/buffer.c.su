@@ -1,0 +1,7 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/buffer.c:51:21:speex_buffer_init	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/buffer.c:62:13:speex_buffer_destroy	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/buffer.c:68:12:speex_buffer_write	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/buffer.c:100:12:speex_buffer_writezeros	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/buffer.c:132:12:speex_buffer_read	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/buffer.c:159:12:speex_buffer_get_available	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/buffer.c:164:12:speex_buffer_resize	16	static

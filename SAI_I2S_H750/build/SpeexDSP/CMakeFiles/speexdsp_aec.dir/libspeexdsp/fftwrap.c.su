@@ -1,0 +1,6 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/fftwrap.c:304:7:spx_fft_init	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/fftwrap.c:314:6:spx_fft_destroy	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/fftwrap.c:336:6:spx_fft	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/fftwrap.c:348:6:spx_ifft	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/fftwrap.c:439:6:spx_fft_float	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/fftwrap.c:443:6:spx_ifft_float	8	static

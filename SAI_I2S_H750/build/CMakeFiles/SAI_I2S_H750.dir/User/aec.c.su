@@ -1,4 +1,2 @@
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/aec.c:31:6:AEC_Reset	16	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/aec.c:41:6:AEC_Init	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/aec.c:51:9:AEC_ProcessSample	16	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/User/aec.c:89:6:AEC_ProcessBlock	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/aec.c:14:5:AEC_Init	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/aec.c:63:6:AEC_Process	8	static

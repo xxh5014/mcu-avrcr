@@ -1,0 +1,3 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/scal.c:85:26:speex_decorrelate_new	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/scal.c:141:13:speex_decorrelate	88	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/scal.c:278:13:speex_decorrelate_destroy	8	static

@@ -39,6 +39,11 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
+  include("/mnt/e/Project2020/MCU/SAI_I2S_H750/build/SpeexDSP/cmake_install.cmake")
+endif()
+
+if(NOT CMAKE_INSTALL_LOCAL_ONLY)
+  # Include the install script for the subdirectory.
   include("/mnt/e/Project2020/MCU/SAI_I2S_H750/build/cmake/stm32cubemx/cmake_install.cmake")
 endif()
 

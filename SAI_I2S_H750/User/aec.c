@@ -1,101 +1,83 @@
-/*
-Acoustic Echo Cancellation
-
-AEC_Handle aec;
-
-AEC_Init(&aec, 0.1f, 0.0001f);
-
-AEC_ProcessBlock(&aec,
-                 far_end_buffer,   // 扬声器参考信号
-                 mic_buffer,       // 麦克风信号
-                 output_buffer,    // 消除回声后的信号
-                 sample_count);
-*/
-
-#include "aec.h"
-
-#include <limits.h>
 #include <stddef.h>
-#include <string.h>
+#include <stdint.h>
 
-static int16_t clamp_pcm16(float sample) {
-    if (sample > (float)INT16_MAX) {
-        return INT16_MAX;
+#include <speex/speex_echo.h>
+#include <speex/speex_preprocess.h>
+
+#define AEC_SAMPLE_RATE     16000
+#define AEC_FRAME_SIZE      256//160//10–20 ms
+#define AEC_FILTER_LENGTH   1600//100–500 ms
+
+static SpeexEchoState *aec_state = NULL;
+static SpeexPreprocessState *pre_state = NULL;
+
+int AEC_Init(void) {
+    int sample_rate = AEC_SAMPLE_RATE;
+
+    aec_state = speex_echo_state_init(AEC_FRAME_SIZE,AEC_FILTER_LENGTH);
+
+    if (aec_state == NULL) {
+        return -1;
     }
-    if (sample < (float)INT16_MIN) {
-        return INT16_MIN;
+
+    if (speex_echo_ctl(aec_state, SPEEX_ECHO_SET_SAMPLING_RATE, &sample_rate) != 0) {
+        speex_echo_state_destroy(aec_state);
+        aec_state = NULL;
+        return -2;
     }
-    return (int16_t)sample;
+
+    //创建 preprocess 后处理实例，就是前面说的：降噪、残余回声抑制、AGC、VAD、去混响的状态内存
+    pre_state = speex_preprocess_state_init(AEC_FRAME_SIZE,AEC_SAMPLE_RATE);
+    if (pre_state == NULL) {
+        speex_echo_state_destroy(aec_state);
+        aec_state = NULL;
+        return -3;
+    }
+
+    int iret = speex_preprocess_ctl(pre_state, SPEEX_PREPROCESS_SET_ECHO_STATE,aec_state);
+    if (iret != 0) {
+        speex_preprocess_state_destroy(pre_state);
+        pre_state = NULL;
+        speex_echo_state_destroy(aec_state);
+        aec_state = NULL;
+        return -4;
+    }
+
+    // 开启噪声抑制
+    int denoise = 1;
+    speex_preprocess_ctl(pre_state, SPEEX_PREPROCESS_SET_DENOISE, &denoise);
+    // 关闭混响
+    int dereverb = 0;
+    speex_preprocess_ctl(pre_state, SPEEX_PREPROCESS_SET_DEREVERB, &dereverb);
+    // 关闭 AGC 
+    int agc = 0;
+    speex_preprocess_ctl(pre_state, SPEEX_PREPROCESS_SET_AGC, &agc);
+    // 关闭 VAD（Voice Activity Detection） **VAD 判断当前这一帧音频里，有没有人在说话（人声 / 静音）**，输出二分类：**有人声 ｜ 静音**
+    int vad = 0;
+    speex_preprocess_ctl(pre_state, SPEEX_PREPROCESS_SET_VAD, &vad);
+
+
+    return 0;
 }
 
-void AEC_Reset(AEC_Handle *aec) {
-    if (aec == NULL) {
+void AEC_Process(const int16_t *mic, const int16_t *speaker, int16_t *output) {
+    if (aec_state == NULL || pre_state == NULL ||
+        mic == NULL || speaker == NULL || output == NULL) {
         return;
     }
 
-    memset(aec->weights, 0, sizeof(aec->weights));
-    memset(aec->reference_history, 0, sizeof(aec->reference_history));
-    aec->history_index = 0U;
+    // 主回声消除
+    speex_echo_cancellation(
+        aec_state,
+        mic,
+        speaker,
+        output
+    );
+
+    // 后处理
+    //int vad_result = speex_preprocess_run(
+    //    pre_state,
+    //    output
+    //);
 }
-
-void AEC_Init(AEC_Handle *aec, float step_size, float leakage) {
-    if (aec == NULL) {
-        return;
-    }
-
-    aec->step_size = (step_size > 0.0f) ? step_size : 0.1f;
-    aec->leakage = (leakage >= 0.0f && leakage < 1.0f) ? leakage : 0.f;//0.0001f;
-    AEC_Reset(aec);
-}
-
-int16_t AEC_ProcessSample(AEC_Handle *aec, int16_t reference, int16_t microphone) {
-    float prediction = 0.0f;
-    float energy = 1.0f;
-    float error;
-    uint32_t index;
-
-    if (aec == NULL) {
-        return microphone;
-    }
-
-    aec->reference_history[aec->history_index] = (float)reference;
-    index = aec->history_index;
-
-    for (uint32_t tap = 0U; tap < AEC_FILTER_TAPS; ++tap) {
-        const float sample = aec->reference_history[index];
-        prediction += aec->weights[tap] * sample;
-        energy += sample * sample;
-        index = (index == 0U) ? (AEC_FILTER_TAPS - 1U) : (index - 1U);
-    }
-
-    error = (float)microphone - prediction;
-    const float adaptation = aec->step_size * error / energy;
-    index = aec->history_index;
-    for (uint32_t tap = 0U; tap < AEC_FILTER_TAPS; ++tap) {
-        aec->weights[tap] =
-            (1.0f - aec->leakage) * aec->weights[tap] +
-            adaptation * aec->reference_history[index];
-        index = (index == 0U) ? (AEC_FILTER_TAPS - 1U) : (index - 1U);
-    }
-
-    aec->history_index++;
-    if (aec->history_index == AEC_FILTER_TAPS) {
-        aec->history_index = 0U;
-    }
-
-    return clamp_pcm16(error);
-}
-
-void AEC_ProcessBlock(AEC_Handle *aec, const int16_t *reference, const int16_t *microphone,
-                      int16_t *output, uint32_t sample_count) {
-    if (aec == NULL || reference == NULL || microphone == NULL || output == NULL) {
-        return;
-    }
-
-    for (uint32_t i = 0U; i < sample_count; ++i) {
-        output[i] = AEC_ProcessSample(aec, reference[i], microphone[i]);
-    }
-}
-
-
 

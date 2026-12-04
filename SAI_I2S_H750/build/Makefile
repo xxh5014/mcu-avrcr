@@ -144,6 +144,19 @@ rust_uart_demo_build/fast:
 .PHONY : rust_uart_demo_build/fast
 
 #=============================================================================
+# Target rules for targets named speexdsp_aec
+
+# Build rule for target.
+speexdsp_aec: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 speexdsp_aec
+.PHONY : speexdsp_aec
+
+# fast build rule for target.
+speexdsp_aec/fast:
+	$(MAKE) $(MAKESILENT) -f SpeexDSP/CMakeFiles/speexdsp_aec.dir/build.make SpeexDSP/CMakeFiles/speexdsp_aec.dir/build
+.PHONY : speexdsp_aec/fast
+
+#=============================================================================
 # Target rules for targets named STM32_Drivers
 
 # Build rule for target.
@@ -1039,6 +1052,7 @@ help:
 	@echo "... rust_uart_demo_build"
 	@echo "... SAI_I2S_H750"
 	@echo "... STM32_Drivers"
+	@echo "... speexdsp_aec"
 	@echo "... Core/Src/dma.obj"
 	@echo "... Core/Src/dma.i"
 	@echo "... Core/Src/dma.s"

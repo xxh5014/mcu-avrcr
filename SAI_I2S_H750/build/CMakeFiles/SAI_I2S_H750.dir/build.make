@@ -718,6 +718,7 @@ SAI_I2S_H750.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/S
 SAI_I2S_H750.elf: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/__/__/Drivers/STM32H7xx_HAL_Driver/Src/stm32h7xx_hal_uart_ex.c.obj
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/build.make
 SAI_I2S_H750.elf: rust-target/thumbv7em-none-eabihf/release/librust_uart_demo.a
+SAI_I2S_H750.elf: SpeexDSP/libspeexdsp_aec.a
 SAI_I2S_H750.elf: CMakeFiles/SAI_I2S_H750.dir/link.txt
 	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --green --bold --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Linking C executable SAI_I2S_H750.elf"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/SAI_I2S_H750.dir/link.txt --verbose=$(VERBOSE)

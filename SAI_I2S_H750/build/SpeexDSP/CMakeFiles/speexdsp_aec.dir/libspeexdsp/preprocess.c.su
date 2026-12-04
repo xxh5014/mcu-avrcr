@@ -1,0 +1,8 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/preprocess.c:660:13:update_noise_prob	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/preprocess.c:614:13:preprocess_analysis	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/preprocess.c:391:30:speex_preprocess_state_init	72	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/preprocess.c:529:13:speex_preprocess_state_destroy	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/preprocess.c:722:12:speex_preprocess_run	112	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/preprocess.c:717:12:speex_preprocess	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/preprocess.c:1009:13:speex_preprocess_estimate_update	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/SpeexDSP/libspeexdsp/preprocess.c:1044:12:speex_preprocess_ctl	16	static

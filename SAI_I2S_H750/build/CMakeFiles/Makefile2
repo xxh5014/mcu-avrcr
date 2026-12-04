@@ -64,11 +64,13 @@ CMAKE_BINARY_DIR = /mnt/e/Project2020/MCU/SAI_I2S_H750/build
 
 # The main recursive "all" target.
 all: CMakeFiles/SAI_I2S_H750.dir/all
+all: SpeexDSP/all
 all: cmake/stm32cubemx/all
 all: User/all
 .PHONY : all
 
 # The main recursive "preinstall" target.
+preinstall: SpeexDSP/preinstall
 preinstall: cmake/stm32cubemx/preinstall
 preinstall: User/preinstall
 .PHONY : preinstall
@@ -76,9 +78,25 @@ preinstall: User/preinstall
 # The main recursive "clean" target.
 clean: CMakeFiles/SAI_I2S_H750.dir/clean
 clean: CMakeFiles/rust_uart_demo_build.dir/clean
+clean: SpeexDSP/clean
 clean: cmake/stm32cubemx/clean
 clean: User/clean
 .PHONY : clean
+
+#=============================================================================
+# Directory level rules for directory SpeexDSP
+
+# Recursive "all" directory target.
+SpeexDSP/all: SpeexDSP/CMakeFiles/speexdsp_aec.dir/all
+.PHONY : SpeexDSP/all
+
+# Recursive "preinstall" directory target.
+SpeexDSP/preinstall:
+.PHONY : SpeexDSP/preinstall
+
+# Recursive "clean" directory target.
+SpeexDSP/clean: SpeexDSP/CMakeFiles/speexdsp_aec.dir/clean
+.PHONY : SpeexDSP/clean
 
 #=============================================================================
 # Directory level rules for directory User
@@ -115,6 +133,7 @@ cmake/stm32cubemx/clean: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/clean
 
 # All Build rule for target.
 CMakeFiles/SAI_I2S_H750.dir/all: CMakeFiles/rust_uart_demo_build.dir/all
+CMakeFiles/SAI_I2S_H750.dir/all: SpeexDSP/CMakeFiles/speexdsp_aec.dir/all
 CMakeFiles/SAI_I2S_H750.dir/all: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/all
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/depend
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/build
@@ -123,7 +142,7 @@ CMakeFiles/SAI_I2S_H750.dir/all: cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/
 
 # Build rule for subdir invocation for target.
 CMakeFiles/SAI_I2S_H750.dir/rule: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles 64
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles 81
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 CMakeFiles/SAI_I2S_H750.dir/all
 	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles 0
 .PHONY : CMakeFiles/SAI_I2S_H750.dir/rule
@@ -162,6 +181,32 @@ rust_uart_demo_build: CMakeFiles/rust_uart_demo_build.dir/rule
 CMakeFiles/rust_uart_demo_build.dir/clean:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/rust_uart_demo_build.dir/build.make CMakeFiles/rust_uart_demo_build.dir/clean
 .PHONY : CMakeFiles/rust_uart_demo_build.dir/clean
+
+#=============================================================================
+# Target rules for target SpeexDSP/CMakeFiles/speexdsp_aec.dir
+
+# All Build rule for target.
+SpeexDSP/CMakeFiles/speexdsp_aec.dir/all:
+	$(MAKE) $(MAKESILENT) -f SpeexDSP/CMakeFiles/speexdsp_aec.dir/build.make SpeexDSP/CMakeFiles/speexdsp_aec.dir/depend
+	$(MAKE) $(MAKESILENT) -f SpeexDSP/CMakeFiles/speexdsp_aec.dir/build.make SpeexDSP/CMakeFiles/speexdsp_aec.dir/build
+	@$(CMAKE_COMMAND) -E cmake_echo_color --switch=$(COLOR) --progress-dir=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles --progress-num=65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81 "Built target speexdsp_aec"
+.PHONY : SpeexDSP/CMakeFiles/speexdsp_aec.dir/all
+
+# Build rule for subdir invocation for target.
+SpeexDSP/CMakeFiles/speexdsp_aec.dir/rule: cmake_check_build_system
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles 17
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 SpeexDSP/CMakeFiles/speexdsp_aec.dir/all
+	$(CMAKE_COMMAND) -E cmake_progress_start /mnt/e/Project2020/MCU/SAI_I2S_H750/build/CMakeFiles 0
+.PHONY : SpeexDSP/CMakeFiles/speexdsp_aec.dir/rule
+
+# Convenience name for target.
+speexdsp_aec: SpeexDSP/CMakeFiles/speexdsp_aec.dir/rule
+.PHONY : speexdsp_aec
+
+# clean rule for target.
+SpeexDSP/CMakeFiles/speexdsp_aec.dir/clean:
+	$(MAKE) $(MAKESILENT) -f SpeexDSP/CMakeFiles/speexdsp_aec.dir/build.make SpeexDSP/CMakeFiles/speexdsp_aec.dir/clean
+.PHONY : SpeexDSP/CMakeFiles/speexdsp_aec.dir/clean
 
 #=============================================================================
 # Target rules for target cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir
