@@ -180,15 +180,17 @@ void HAL_I2S_TxCpltCallback(I2S_HandleTypeDef *hi2s) {
 }
 
 void push_i2s_stereo(volatile I2S_QUEUE_STRUCT *queue, volatile int16_t *rx_buffer) {
-  volatile int16_t *buf = queue->buf[queue->write_index];
+  volatile uint8_t write_index = queue->write_index;
+  volatile int16_t *buf = queue->buf[write_index];
   for(int i=0; i<STEREO_HALF_FRAME_SIZE; i++) {
     buf[i] = rx_buffer[i];
   }
   __DMB();
 
-  queue->write_index++;
-  if(queue->write_index>=I2S_QUEUE_CNT) 
-    queue->write_index = 0;
+  write_index++;
+  if(write_index>=I2S_QUEUE_CNT) 
+    write_index = 0;
+  queue->write_index = write_index;
 }
 
 void pop_i2s_stereo(volatile I2S_QUEUE_STRUCT *queue) {

@@ -1,0 +1,5 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt.c:62:5:resampling_factor	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt.c:238:6:comb_filter	64	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt.c:329:6:init_caps	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt.c:342:13:opus_strerror	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt.c:360:13:opus_get_version_string	0	static

@@ -1,0 +1,8 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/vq.c:75:13:exp_rotation1	4	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/vq.c:183:17:extract_collapse_mask	20	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/vq.c:104:6:exp_rotation	56	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/vq.c:205:12:op_pvq_search_c	48	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/vq.c:550:10:alg_quant	56	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/vq.c:619:10:alg_unquant	48	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/vq.c:693:6:renormalise_vector	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/vq.c:722:12:stereo_itheta	16	static

@@ -105,4 +105,8 @@ CMakeFiles/SAI_I2S_H750.dir/Core/Src/main.c.obj: \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/User/voice.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/User/formant.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/User/rust_demo.h \
- /mnt/e/Project2020/MCU/SAI_I2S_H750/User/aec.h
+ /mnt/e/Project2020/MCU/SAI_I2S_H750/User/aec.h \
+ /mnt/e/Project2020/MCU/SAI_I2S_H750/User/avrcr_opus.h \
+ /mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/include/opus.h \
+ /mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/include/opus_types.h \
+ /mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/include/opus_defines.h

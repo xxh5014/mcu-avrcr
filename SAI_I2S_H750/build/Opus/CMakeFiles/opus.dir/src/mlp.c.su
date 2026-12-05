@@ -1,0 +1,3 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mlp.c:60:13:gemm_accum	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mlp.c:70:6:analysis_compute_dense	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mlp.c:92:6:analysis_compute_gru	576	static

@@ -1,0 +1,9 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_decoder.c:576:13:prefilter_and_fold	96	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_decoder.c:318:6:deemphasis	56	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_decoder.c:552:12:celt_plc_pitch_search	4120	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_decoder.c:413:6:celt_synthesis	112	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_decoder.c:181:5:celt_decoder_get_size	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_decoder.c:1100:5:celt_decode_with_ec_dred	4680	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_decoder.c:1615:5:celt_decode_with_ec	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_decoder.c:1722:5:opus_custom_decoder_ctl	28	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_decoder.c:224:5:celt_decoder_init	24	static

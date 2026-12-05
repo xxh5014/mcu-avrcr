@@ -1,0 +1,13 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:310:13:opus_copy_channel_out_float	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:337:13:opus_copy_channel_out_short	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:363:13:opus_copy_channel_out_int24	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:53:12:opus_multistream_decoder_get_size	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:66:5:opus_multistream_decoder_init	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:113:16:opus_multistream_decoder_create	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:430:5:opus_multistream_decoder_ctl_va_list	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:552:5:opus_multistream_decoder_ctl	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:178:5:opus_multistream_decode_native	232	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:395:5:opus_multistream_decode	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:408:5:opus_multistream_decode24	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:422:5:opus_multistream_decode_float	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream_decoder.c:562:6:opus_multistream_decoder_destroy	8	static

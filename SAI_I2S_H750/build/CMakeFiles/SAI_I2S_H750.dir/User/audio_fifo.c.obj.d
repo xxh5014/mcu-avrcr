@@ -1,6 +1,7 @@
 CMakeFiles/SAI_I2S_H750.dir/User/audio_fifo.c.obj: \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/User/audio_fifo.c \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/User/audio_fifo.h \
+ /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Core/Inc/main.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/STM32H7xx_HAL_Driver/Inc/stm32h7xx_hal.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Core/Inc/stm32h7xx_hal_conf.h \
@@ -9,7 +10,6 @@ CMakeFiles/SAI_I2S_H750.dir/User/audio_fifo.c.obj: \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32H7xx/Include/stm32h7xx.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/CMSIS/Device/ST/STM32H7xx/Include/stm32h750xx.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/CMSIS/Include/core_cm7.h \
- /usr/lib/gcc/arm-none-eabi/10.3.1/include/stdint.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/CMSIS/Include/cmsis_version.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/CMSIS/Include/cmsis_compiler.h \
  /mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/stm32cubemx/../../Drivers/CMSIS/Include/cmsis_gcc.h \

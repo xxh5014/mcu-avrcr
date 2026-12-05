@@ -46,6 +46,8 @@ file(REMOVE_RECURSE
   "CMakeFiles/SAI_I2S_H750.dir/User/anti_howling.c.obj.d"
   "CMakeFiles/SAI_I2S_H750.dir/User/audio_fifo.c.obj"
   "CMakeFiles/SAI_I2S_H750.dir/User/audio_fifo.c.obj.d"
+  "CMakeFiles/SAI_I2S_H750.dir/User/avrcr_opus.c.obj"
+  "CMakeFiles/SAI_I2S_H750.dir/User/avrcr_opus.c.obj.d"
   "CMakeFiles/SAI_I2S_H750.dir/User/beamforming.c.obj"
   "CMakeFiles/SAI_I2S_H750.dir/User/beamforming.c.obj.d"
   "CMakeFiles/SAI_I2S_H750.dir/User/digital_filter.c.obj"

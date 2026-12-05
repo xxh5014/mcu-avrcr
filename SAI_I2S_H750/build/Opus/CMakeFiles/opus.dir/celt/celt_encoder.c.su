@@ -1,0 +1,10 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:650:19:l1_metric	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:1305:12:tone_lpc	20	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:267:12:transient_analysis	104	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:511:13:compute_mdcts	104	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:663:12:tf_analysis	128	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:144:5:celt_encoder_get_size	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:557:6:celt_preemphasis	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:1725:5:celt_encode_with_ec	640	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:2941:5:opus_custom_encoder_ctl	36	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_encoder.c:240:5:celt_encoder_init	24	static

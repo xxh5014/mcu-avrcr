@@ -223,6 +223,9 @@ CMAKE_TOOLCHAIN_FILE:FILEPATH=/mnt/e/Project2020/MCU/SAI_I2S_H750/cmake/gcc-arm-
 // Studio IDE projects all commands are done without /nologo.
 CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 
+//Use SILK fixed-point implementation
+OPUS_FIXED_POINT:BOOL=OFF
+
 //Value Computed by CMake
 SAI_I2S_H750_BINARY_DIR:STATIC=/mnt/e/Project2020/MCU/SAI_I2S_H750/build
 
@@ -231,6 +234,15 @@ SAI_I2S_H750_IS_TOP_LEVEL:STATIC=ON
 
 //Value Computed by CMake
 SAI_I2S_H750_SOURCE_DIR:STATIC=/mnt/e/Project2020/MCU/SAI_I2S_H750
+
+//Value Computed by CMake
+opus_BINARY_DIR:STATIC=/mnt/e/Project2020/MCU/SAI_I2S_H750/build/Opus
+
+//Value Computed by CMake
+opus_IS_TOP_LEVEL:STATIC=OFF
+
+//Value Computed by CMake
+opus_SOURCE_DIR:STATIC=/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus
 
 
 ########################
@@ -342,7 +354,7 @@ CMAKE_MODULE_LINKER_FLAGS_RELWITHDEBINFO-ADVANCED:INTERNAL=1
 //ADVANCED property for variable: CMAKE_NM
 CMAKE_NM-ADVANCED:INTERNAL=1
 //number of local generators
-CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=4
+CMAKE_NUMBER_OF_MAKEFILES:INTERNAL=5
 //ADVANCED property for variable: CMAKE_OBJDUMP
 CMAKE_OBJDUMP-ADVANCED:INTERNAL=1
 //Platform information initialized

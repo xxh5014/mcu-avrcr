@@ -1,0 +1,10 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:102:13:ec_dec_normalize	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:119:6:ec_dec_init	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:139:10:ec_decode	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:146:10:ec_decode_bin	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:153:6:ec_dec_update	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:162:5:ec_dec_bit_logp	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:177:5:ec_dec_icdf	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:198:5:ec_dec_icdf16	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:246:13:ec_dec_bits	20	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entdec.c:219:13:ec_dec_uint	24	static

@@ -1,0 +1,4 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/laplace.c:51:6:ec_laplace_encode	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/laplace.c:94:5:ec_laplace_decode	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/laplace.c:136:6:ec_laplace_encode_p0	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/laplace.c:164:5:ec_laplace_decode_p0	48	static

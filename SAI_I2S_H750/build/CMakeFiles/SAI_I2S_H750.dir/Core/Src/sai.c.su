@@ -1,8 +1,9 @@
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:38:9:i24_to_i16	0	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:49:6:init_sai	8	static
 /mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:66:6:sai_push_to_queue	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:80:6:HAL_SAI_RxHalfCpltCallback	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:88:6:HAL_SAI_RxCpltCallback	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:103:6:MX_SAI1_Init	8	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:154:6:HAL_SAI_MspInit	48	static
-/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:253:6:HAL_SAI_MspDeInit	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:79:5:handle_sai	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:102:6:HAL_SAI_RxHalfCpltCallback	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:110:6:HAL_SAI_RxCpltCallback	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:125:6:MX_SAI1_Init	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:176:6:HAL_SAI_MspInit	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Core/Src/sai.c:275:6:HAL_SAI_MspDeInit	8	static

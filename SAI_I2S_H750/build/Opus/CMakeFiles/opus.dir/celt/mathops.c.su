@@ -1,0 +1,3 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/mathops.c:45:10:isqrt32	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/mathops.c:307:6:celt_float2int16_c	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/mathops.c:316:5:opus_limit2_checkwithin1_c	0	static

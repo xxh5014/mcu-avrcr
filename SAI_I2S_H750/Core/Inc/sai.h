@@ -65,6 +65,7 @@ extern volatile SAI_QUEUE_STRUCT sai1B_audio_queue;
 
 void init_sai();
 int16_t i24_to_i16(int32_t raw_sample);
+int handle_sai(volatile SAI_QUEUE_STRUCT *sai_queue, volatile int16_t *i16_buf);
 
 /* USER CODE END Prototypes */
 

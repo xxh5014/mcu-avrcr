@@ -1,0 +1,4 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream.c:41:5:validate_layout	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream.c:57:5:get_left_channel	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream.c:69:5:get_right_channel	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_multistream.c:81:5:get_mono_channel	8	static

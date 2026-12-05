@@ -6,8 +6,8 @@
 extern "C" {
 #endif
 
-#include "main.h"
 #include <stdint.h>
+#include "main.h"
 
 #define AUDIO_FIFO_COUNT  3U
 #define AUDIO_FIFO_SIZE   3200U

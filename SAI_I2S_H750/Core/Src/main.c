@@ -49,6 +49,7 @@ _sbrk() 原先从 _end 开始分配，并以 _estack - _Min_Stack_Size 作为堆
 #include "formant.h"
 #include "rust_demo.h"
 #include "aec.h"
+#include "avrcr_opus.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -114,29 +115,6 @@ if (mic_mono_buffer_size[0] == MIC_MONO_BUFFER_SIZE) {
 
 int16_t stereo_buf[STEREO_FRAME_SIZE];
 int16_t stereo2_buf[STEREO_FRAME_SIZE];
-int16_t stereo3_buf[1600];
-int handle_sai(volatile SAI_QUEUE_STRUCT *sai_queue, volatile int16_t *i16_buf) {//指针传递，最好用volatile修饰，否则会导致编译器优化，导致指针失效
-  volatile uint8_t sai_read_index = sai_queue->read_index;
-  if(sai_read_index != sai_queue->write_index) {
-    volatile int32_t *samples = sai_queue->samples[sai_read_index];
-    for(int i=0; i<STEREO_HALF_FRAME_SIZE; i++) {
-      i16_buf[i] = (int16_t)(samples[i] >> 8);
-      //i16_buf[i]*=1;
-      //embedfire_send_actual_val(0x01, (int32_t)i16_buf[i]);
-    }
-    
-    __DMB();
-
-    sai_read_index++;
-    if(sai_read_index>=SAI_QUEUE_CNT)
-      sai_read_index = 0;
-    sai_queue->read_index = sai_read_index;
-      //embedfire_send_actual_val(0x02, 300);
-    //myprint(SERIAL_N_DEBUG, "ri: %d,  wi:%d\r\n", sai_queue->read_index, sai_queue->write_index);
-    return STEREO_HALF_FRAME_SIZE;
-  }
-  return 0;
-}
 /* USER CODE END 0 */
 
 /**
@@ -195,7 +173,7 @@ int main(void)
   }
 //
   Generate_Sine(stereo_buf, TONE_FREQ, AMPLITUDE);
-  //Generate_Sine(stereo2_buf, TONE_FREQ, AMPLITUDE);
+  Generate_Sine(stereo2_buf, 2000, AMPLITUDE);
  // Generate_Sine(stereo3_buf, 2000, AMPLITUDE);
   push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
 
@@ -209,10 +187,11 @@ int main(void)
   lowpass4_init(SAMPLE_RATE, 600.0f);
 
   init_fft();
-  iret = AEC_Init();
-  if (iret != 0) {
-    myprint(SERIAL_N_DEBUG, "AEC init failed: %d\r\n", iret);
-  }
+  audio_codec_init();
+  //iret = AEC_Init();
+  //if (iret != 0) {
+  //  myprint(SERIAL_N_DEBUG, "AEC init failed: %d\r\n", iret);
+  //}
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -222,20 +201,21 @@ int main(void)
 		usart_send(SERIAL_N_DEBUG);
     pop_i2s_stereo(&i2s1_stereo_queue);
     
-    //iret = handle_sai(&sai1A_audio_queue, stereo_buf);
+    iret = handle_sai(&sai1A_audio_queue, stereo_buf);
     if(iret>0) {
-            //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
-            //AEC_Process(const int16_t *mic, const int16_t *speaker, stereo2_buf);
+      push_stereo_opus_mono(stereo_buf, STEREO_HALF_FRAME_SIZE);
+      push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
+      //AEC_Process(const int16_t *mic, const int16_t *speaker, stereo2_buf);
       //mixing_push_to_queue(&mixing_mono_queue_1, stereo_buf, 0);
       //Generate_Sine(stereo_buf, TONE_FREQ, AMPLITUDE);
       //mixing_push_to_queue(&mixing_mono_queue_2, stereo2_buf, 1);
-  //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
+      //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
     }
 
 
-    //iret = handle_sai(&sai1B_audio_queue, stereo_buf);
+    iret = handle_sai(&sai1B_audio_queue, stereo2_buf);
     if(iret>0) {
-        //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
+      //push_i2s_stereo(&i2s1_stereo_queue, stereo2_buf);
       //mixing_push_to_queue(&mixing_mono_queue_2, stereo_buf, 1);
     }
 
@@ -254,8 +234,8 @@ int main(void)
 
       timer_100ms += tick_temp;
       if(timer_100ms >= 100) {
-            myprint(SERIAL_N_DEBUG, "timer_100ms\r\n");
-        AEC_Process(stereo_buf, stereo2_buf, stereo3_buf);
+            //myprint(SERIAL_N_DEBUG, "timer_100ms\r\n");
+        //AEC_Process(stereo_buf, stereo2_buf, stereo3_buf);
         //push_i2s_stereo(&i2s1_stereo_queue, stereo3_buf);
         timer_100ms = 0;
       }

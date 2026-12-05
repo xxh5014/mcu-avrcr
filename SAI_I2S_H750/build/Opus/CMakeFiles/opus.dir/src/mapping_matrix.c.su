@@ -1,0 +1,9 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mapping_matrix.c:40:12:mapping_matrix_get_size	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mapping_matrix.c:57:13:mapping_matrix_get_data	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mapping_matrix.c:63:6:mapping_matrix_init	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mapping_matrix.c:85:6:mapping_matrix_multiply_channel_in_float	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mapping_matrix.c:115:6:mapping_matrix_multiply_channel_out_float	28	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mapping_matrix.c:148:6:mapping_matrix_multiply_channel_in_short	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mapping_matrix.c:192:6:mapping_matrix_multiply_channel_out_short	36	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mapping_matrix.c:223:6:mapping_matrix_multiply_channel_in_int24	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/mapping_matrix.c:257:6:mapping_matrix_multiply_channel_out_int24	48	static

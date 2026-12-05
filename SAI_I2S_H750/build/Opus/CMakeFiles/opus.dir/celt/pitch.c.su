@@ -1,0 +1,5 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/pitch.c:45:13:find_best_pitch	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/pitch.c:140:6:pitch_downsample	96	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/pitch.c:230:1:celt_pitch_xcorr_c	56	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/pitch.c:307:6:pitch_search	72	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/pitch.c:454:12:remove_doubling	152	dynamic

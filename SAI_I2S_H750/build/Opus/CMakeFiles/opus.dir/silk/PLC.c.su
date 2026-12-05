@@ -1,0 +1,3 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/PLC.c:61:6:silk_PLC_Reset	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/PLC.c:72:6:silk_PLC	176	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/PLC.c:433:6:silk_PLC_glue_frames	32	static

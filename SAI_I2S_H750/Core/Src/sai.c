@@ -76,6 +76,28 @@ void sai_push_to_queue(volatile SAI_QUEUE_STRUCT *queue, volatile int32_t *rx_bu
     write_index = 0;
   queue->write_index = write_index;
 }
+int handle_sai(volatile SAI_QUEUE_STRUCT *sai_queue, volatile int16_t *i16_buf) {//指针传递，最好用volatile修饰，否则会导致编译器优化，导致指针失效
+  volatile uint8_t read_index = sai_queue->read_index;
+  if(read_index != sai_queue->write_index) {
+    volatile int32_t *samples = sai_queue->samples[read_index];
+    for(int i=0; i<STEREO_HALF_FRAME_SIZE; i++) {
+      i16_buf[i] = (int16_t)(samples[i] >> 8);
+      //i16_buf[i]*=1;
+      //embedfire_send_actual_val(0x01, (int32_t)i16_buf[i]);
+    }
+    
+    __DMB();
+
+    read_index++;
+    if(read_index>=SAI_QUEUE_CNT)
+      read_index = 0;
+    sai_queue->read_index = read_index;
+      //embedfire_send_actual_val(0x02, 300);
+    //myprint(SERIAL_N_DEBUG, "ri: %d,  wi:%d\r\n", sai_queue->read_index, sai_queue->write_index);
+    return STEREO_HALF_FRAME_SIZE;
+  }
+  return 0;
+}
 
 void HAL_SAI_RxHalfCpltCallback(SAI_HandleTypeDef *hsai) {
     if (hsai->Instance == SAI1_Block_A) {

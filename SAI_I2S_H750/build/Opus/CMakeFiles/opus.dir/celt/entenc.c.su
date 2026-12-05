@@ -1,0 +1,12 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:82:13:ec_enc_carry_out	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:112:6:ec_enc_init	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:128:6:ec_encode	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:139:6:ec_encode_bin	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:151:6:ec_enc_bit_logp	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:164:6:ec_enc_icdf	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:175:6:ec_enc_icdf16	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:204:6:ec_enc_bits	36	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:186:6:ec_enc_uint	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:225:6:ec_enc_patch_initial_bits	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:248:6:ec_enc_shrink	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/entenc.c:255:6:ec_enc_done	24	static

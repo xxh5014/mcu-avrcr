@@ -1,0 +1,5 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/dec_API.c:64:10:silk_LoadOSCEModels	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/dec_API.c:80:10:silk_Get_Decoder_Size	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/dec_API.c:92:10:silk_ResetDecoder	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/dec_API.c:110:10:silk_InitDecoder	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/dec_API.c:135:10:silk_Decode	760	dynamic

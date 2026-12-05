@@ -1,0 +1,3 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/enc_API.c:60:10:silk_Get_Encoder_Size	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/enc_API.c:79:10:silk_InitEncoder	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/silk/enc_API.c:150:10:silk_Encode	216	dynamic

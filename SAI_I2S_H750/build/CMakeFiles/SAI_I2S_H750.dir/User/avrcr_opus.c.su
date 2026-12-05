@@ -1,0 +1,6 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/avrcr_opus.c:44:13:audio_codec_destroy_states	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/avrcr_opus.c:7:6:push_stereo_opus_mono	4	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/avrcr_opus.c:21:5:pop_opus_stereo	4	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/avrcr_opus.c:57:5:audio_codec_init	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/avrcr_opus.c:106:5:audio_codec_encode	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/User/avrcr_opus.c:117:5:audio_codec_decode	24	static

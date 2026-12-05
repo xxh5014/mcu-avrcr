@@ -38,6 +38,7 @@ set(CMAKE_ASM_TARGET_INCLUDE_PATH
   "SpeexDSP/include"
   "SpeexDSP/include/speex"
   "../SpeexDSP/include"
+  "../Opus/include"
   )
 
 # The set of dependency files which are needed:
@@ -65,6 +66,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/aec.c" "CMakeFiles/SAI_I2S_H750.dir/User/aec.c.obj" "gcc" "CMakeFiles/SAI_I2S_H750.dir/User/aec.c.obj.d"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/anti_howling.c" "CMakeFiles/SAI_I2S_H750.dir/User/anti_howling.c.obj" "gcc" "CMakeFiles/SAI_I2S_H750.dir/User/anti_howling.c.obj.d"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/audio_fifo.c" "CMakeFiles/SAI_I2S_H750.dir/User/audio_fifo.c.obj" "gcc" "CMakeFiles/SAI_I2S_H750.dir/User/audio_fifo.c.obj.d"
+  "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/avrcr_opus.c" "CMakeFiles/SAI_I2S_H750.dir/User/avrcr_opus.c.obj" "gcc" "CMakeFiles/SAI_I2S_H750.dir/User/avrcr_opus.c.obj.d"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/beamforming.c" "CMakeFiles/SAI_I2S_H750.dir/User/beamforming.c.obj" "gcc" "CMakeFiles/SAI_I2S_H750.dir/User/beamforming.c.obj.d"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/digital_filter.c" "CMakeFiles/SAI_I2S_H750.dir/User/digital_filter.c.obj" "gcc" "CMakeFiles/SAI_I2S_H750.dir/User/digital_filter.c.obj.d"
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/User/embedfire.c" "CMakeFiles/SAI_I2S_H750.dir/User/embedfire.c.obj" "gcc" "CMakeFiles/SAI_I2S_H750.dir/User/embedfire.c.obj.d"
@@ -83,6 +85,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
 # Targets to which this target links.
 set(CMAKE_TARGET_LINKED_INFO_FILES
   "/mnt/e/Project2020/MCU/SAI_I2S_H750/build/SpeexDSP/CMakeFiles/speexdsp_aec.dir/DependInfo.cmake"
+  "/mnt/e/Project2020/MCU/SAI_I2S_H750/build/Opus/CMakeFiles/opus.dir/DependInfo.cmake"
   )
 
 # Fortran module output directory.

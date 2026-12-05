@@ -1,0 +1,11 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:71:13:opus_projection_copy_channel_out_short	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:92:13:opus_projection_copy_channel_out_int24	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:48:13:opus_projection_copy_channel_out_float	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:128:12:opus_projection_decoder_get_size	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:146:5:opus_projection_decoder_init	304	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:197:24:opus_projection_decoder_create	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:239:5:opus_projection_decode	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:248:5:opus_projection_decode24	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:258:5:opus_projection_decode_float	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:267:5:opus_projection_decoder_ctl	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_decoder.c:279:6:opus_projection_decoder_destroy	8	static

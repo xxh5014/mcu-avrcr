@@ -1,0 +1,7 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/analysis.c:115:19:silk_resampler_down2_hp	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/analysis.c:165:19:downmix_and_resample	64	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/analysis.c:445:13:tonality_analysis	11480	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/analysis.c:225:6:tonality_analysis_reset	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/analysis.c:216:6:tonality_analysis_init	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/analysis.c:232:6:tonality_get_info	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/analysis.c:954:6:run_analysis	72	static

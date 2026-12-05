@@ -144,6 +144,19 @@ rust_uart_demo_build/fast:
 .PHONY : rust_uart_demo_build/fast
 
 #=============================================================================
+# Target rules for targets named opus
+
+# Build rule for target.
+opus: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 opus
+.PHONY : opus
+
+# fast build rule for target.
+opus/fast:
+	$(MAKE) $(MAKESILENT) -f Opus/CMakeFiles/opus.dir/build.make Opus/CMakeFiles/opus.dir/build
+.PHONY : opus/fast
+
+#=============================================================================
 # Target rules for targets named speexdsp_aec
 
 # Build rule for target.
@@ -721,6 +734,30 @@ User/audio_fifo.c.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/User/audio_fifo.c.s
 .PHONY : User/audio_fifo.c.s
 
+User/avrcr_opus.obj: User/avrcr_opus.c.obj
+.PHONY : User/avrcr_opus.obj
+
+# target to build an object file
+User/avrcr_opus.c.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/User/avrcr_opus.c.obj
+.PHONY : User/avrcr_opus.c.obj
+
+User/avrcr_opus.i: User/avrcr_opus.c.i
+.PHONY : User/avrcr_opus.i
+
+# target to preprocess a source file
+User/avrcr_opus.c.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/User/avrcr_opus.c.i
+.PHONY : User/avrcr_opus.c.i
+
+User/avrcr_opus.s: User/avrcr_opus.c.s
+.PHONY : User/avrcr_opus.s
+
+# target to generate assembly for a file
+User/avrcr_opus.c.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/SAI_I2S_H750.dir/build.make CMakeFiles/SAI_I2S_H750.dir/User/avrcr_opus.c.s
+.PHONY : User/avrcr_opus.c.s
+
 User/beamforming.obj: User/beamforming.c.obj
 .PHONY : User/beamforming.obj
 
@@ -1052,6 +1089,7 @@ help:
 	@echo "... rust_uart_demo_build"
 	@echo "... SAI_I2S_H750"
 	@echo "... STM32_Drivers"
+	@echo "... opus"
 	@echo "... speexdsp_aec"
 	@echo "... Core/Src/dma.obj"
 	@echo "... Core/Src/dma.i"
@@ -1122,6 +1160,9 @@ help:
 	@echo "... User/audio_fifo.obj"
 	@echo "... User/audio_fifo.i"
 	@echo "... User/audio_fifo.s"
+	@echo "... User/avrcr_opus.obj"
+	@echo "... User/avrcr_opus.i"
+	@echo "... User/avrcr_opus.s"
 	@echo "... User/beamforming.obj"
 	@echo "... User/beamforming.i"
 	@echo "... User/beamforming.s"

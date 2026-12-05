@@ -1,0 +1,8 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/quant_bands.c:156:12:quant_coarse_energy_impl	128	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/quant_bands.c:260:6:quant_coarse_energy	232	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/quant_bands.c:360:6:quant_fine_energy	80	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/quant_bands.c:401:6:quant_energy_finalise	72	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/quant_bands.c:431:6:unquant_coarse_energy	80	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/quant_bands.c:496:6:unquant_fine_energy	64	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/quant_bands.c:525:6:unquant_energy_finalise	72	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/quant_bands.c:553:6:amp2Log2	56	static

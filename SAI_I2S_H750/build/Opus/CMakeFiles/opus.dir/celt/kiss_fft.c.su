@@ -1,0 +1,3 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/kiss_fft.c:562:6:opus_fft_impl	160	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/kiss_fft.c:615:6:opus_fft_c	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/kiss_fft.c:638:6:opus_ifft_c	16	static

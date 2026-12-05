@@ -1,0 +1,14 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:45:19:skip_extension_payload	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:98:19:skip_extension	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:157:12:opus_extension_iterator_next_repeat	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:423:12:write_extension_payload	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:120:6:opus_extension_iterator_init	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:137:6:opus_extension_iterator_reset	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:149:6:opus_extension_iterator_set_frame_max	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:226:5:opus_extension_iterator_next	40	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:311:5:opus_extension_iterator_find	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:329:12:opus_packet_extensions_count	80	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:341:12:opus_packet_extensions_count_ext	96	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:359:12:opus_packet_extensions_parse	104	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:386:12:opus_packet_extensions_parse_ext	296	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/extensions.c:471:12:opus_packet_extensions_generate	704	static

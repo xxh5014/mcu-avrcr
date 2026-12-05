@@ -1,0 +1,13 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:147:23:get_multistream_encoder	0	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:92:12:get_order_plus_one_from_channels	16	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:64:13:opus_projection_copy_channel_in_short	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:78:13:opus_projection_copy_channel_in_int24	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:49:13:opus_projection_copy_channel_in_float	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:156:12:opus_projection_ambisonics_encoder_get_size	32	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:230:5:opus_projection_ambisonics_encoder_init	320	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:364:24:opus_projection_ambisonics_encoder_create	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:400:5:opus_projection_encode	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:409:5:opus_projection_encode24	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:419:5:opus_projection_encode_float	48	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:429:6:opus_projection_encoder_destroy	8	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/src/opus_projection_encoder.c:434:5:opus_projection_encoder_ctl	36	static

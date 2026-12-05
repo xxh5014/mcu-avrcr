@@ -1,0 +1,5 @@
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/pitch.h:65:25:xcorr_kernel_c	12	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_lpc.c:37:6:_celt_lpc	24	static
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_lpc.c:146:6:celt_fir_c	72	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_lpc.c:194:6:celt_iir	88	dynamic
+/mnt/e/Project2020/MCU/SAI_I2S_H750/Opus/celt/celt_lpc.c:284:5:_celt_autocorr	48	dynamic

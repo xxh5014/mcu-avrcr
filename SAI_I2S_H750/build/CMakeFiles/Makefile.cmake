@@ -8,6 +8,7 @@ set(CMAKE_DEPENDS_GENERATOR "Unix Makefiles")
 set(CMAKE_MAKEFILE_DEPENDS
   "CMakeCache.txt"
   "../CMakeLists.txt"
+  "../Opus/CMakeLists.txt"
   "../SpeexDSP/CMakeLists.txt"
   "../SpeexDSP/include/speex/speexdsp_config_types.h.in"
   "../User/CMakeLists.txt"
@@ -123,6 +124,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
   "CMakeFiles/3.22.1/CMakeCXXCompiler.cmake"
   "CMakeFiles/3.22.1/CMakeASMCompiler.cmake"
   "CMakeFiles/CMakeDirectoryInformation.cmake"
+  "Opus/CMakeFiles/CMakeDirectoryInformation.cmake"
   "SpeexDSP/include/speex/speexdsp_config_types.h"
   "SpeexDSP/CMakeFiles/CMakeDirectoryInformation.cmake"
   "cmake/stm32cubemx/CMakeFiles/CMakeDirectoryInformation.cmake"
@@ -133,6 +135,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
 set(CMAKE_DEPEND_INFO_FILES
   "CMakeFiles/SAI_I2S_H750.dir/DependInfo.cmake"
   "CMakeFiles/rust_uart_demo_build.dir/DependInfo.cmake"
+  "Opus/CMakeFiles/opus.dir/DependInfo.cmake"
   "SpeexDSP/CMakeFiles/speexdsp_aec.dir/DependInfo.cmake"
   "cmake/stm32cubemx/CMakeFiles/STM32_Drivers.dir/DependInfo.cmake"
   )
