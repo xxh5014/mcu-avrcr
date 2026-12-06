@@ -67,7 +67,7 @@ FLASH (rx)      : ORIGIN = 0x8000000, LENGTH = 128K
 _estack = ORIGIN(DTCMRAM) + LENGTH(DTCMRAM);    /* end of RAM */
 _sstack = _estack - _Min_Stack_Size;
 /* Generate a link error if heap and stack don't fit into RAM */
-_Min_Heap_Size = 0x60000;    /* 384 KB heap for SpeexDSP  */
+_Min_Heap_Size = 0x40000;    /* 254 KB heap for SpeexDSP  */
 _Min_Stack_Size = 0x400; /* required amount of stack */
 
 /* Define output sections */

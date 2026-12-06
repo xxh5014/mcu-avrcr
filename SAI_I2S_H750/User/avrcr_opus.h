@@ -7,6 +7,7 @@ extern "C" {
 
 #include <stdint.h>
 #include <opus.h>
+#include "voice.h"
 
 #define MONO_16kHz_5ms_size          80
 #define MONO_16kHz_10ms_size         160
@@ -14,7 +15,7 @@ extern "C" {
 #define MONO_16kHz_40ms_size         640
 #define MONO_16kHz_80ms_size         1280
 
-#define MONO_OPUS_PACKET_SIZE        3200
+#define MONO_OPUS_PACKET_SIZE        2000
 
 
 typedef struct OPUS_QUEUE_STRUCT {
@@ -22,6 +23,12 @@ typedef struct OPUS_QUEUE_STRUCT {
     uint16_t read_index; // 读取索引
     uint16_t write_index; // 写入索引
 } OPUS_QUEUE_STRUCT;
+
+typedef struct PCM_QUEUE_STRUCT {
+    int16_t buf[STEREO_HALF_FRAME_SIZE];
+    uint16_t read_index; // 读取索引
+    uint16_t write_index; // 写入索引
+} PCM_QUEUE_STRUCT;
 
 #define AUDIO_CODEC_SAMPLE_RATE          16000
 #define AUDIO_CODEC_CHANNELS             1
@@ -38,6 +45,7 @@ int audio_codec_decode(const uint8_t *packet, int packet_len,
 
 void push_stereo_opus_mono(volatile int16_t *rx_buffer,uint32_t size);
 int pop_opus_stereo();
+void handle_opus();
 #ifdef __cplusplus
 }
 #endif

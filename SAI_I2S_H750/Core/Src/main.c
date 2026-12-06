@@ -186,7 +186,7 @@ int main(void)
 
   lowpass4_init(SAMPLE_RATE, 600.0f);
 
-  init_fft();
+  //init_fft();
   audio_codec_init();
   //iret = AEC_Init();
   //if (iret != 0) {
@@ -204,7 +204,7 @@ int main(void)
     iret = handle_sai(&sai1A_audio_queue, stereo_buf);
     if(iret>0) {
       push_stereo_opus_mono(stereo_buf, STEREO_HALF_FRAME_SIZE);
-      push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
+      //push_i2s_stereo(&i2s1_stereo_queue, stereo_buf);
       //AEC_Process(const int16_t *mic, const int16_t *speaker, stereo2_buf);
       //mixing_push_to_queue(&mixing_mono_queue_1, stereo_buf, 0);
       //Generate_Sine(stereo_buf, TONE_FREQ, AMPLITUDE);
@@ -219,6 +219,7 @@ int main(void)
       //mixing_push_to_queue(&mixing_mono_queue_2, stereo_buf, 1);
     }
 
+    handle_opus();
     //handle_mixing();
     /* USER CODE END WHILE */
 
